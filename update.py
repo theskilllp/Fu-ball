@@ -1,7 +1,7 @@
 import os,json,math,datetime as dt
 from pathlib import Path
 import requests
-LEAGUES={'BL1':'Bundesliga','PL':'Premier League','PD':'La Liga','SA':'Serie A','FL1':'Ligue 1'}
+LEAGUES={'BL1':'Bundesliga','PL':'Premier League','PD':'La Liga','SA':'Serie A','FL1':'Ligue 1','CL':'Champions League'}
 ALIASES={'bayern munich':'bayern munich','bayern munchen':'bayern munich','bayern münchen':'bayern munich'}
 def norm(s):
  import unicodedata,re
@@ -19,21 +19,54 @@ def predict(rows,h,a):
  y=max(.15,min(5,avg(4,a,2,ma)*avg(4,h,1,ma)/max(.1,ma)))
  p=[(i,j,math.exp(-x-y)*x**i*y**j/math.factorial(i)/math.factorial(j)) for i in range(16) for j in range(16)]
  return [{'score':f'{i}:{j}','p':round(v*100,2)} for i,j,v in sorted(p,key=lambda t:t[2],reverse=True)[:5]]
+import csv, io, time
+from zoneinfo import ZoneInfo
+EXTRA={'TUR_1_super-lig':'Süper Lig','GER_CUP_dfb-pokal':'DFB-Pokal','UEFA_1_europa-league':'Europa League','UEFA_1_conference-league':'Conference League'}
+BASE='https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data'
+def parse(t): return dt.datetime.fromisoformat(t.replace('Z','+00:00'))
+def fetch_csv(folder,kind,season):
+ r=requests.get(f'{BASE}/{folder}/{kind}_{season}.csv',timeout=40); r.raise_for_status(); return list(csv.DictReader(io.StringIO(r.text)))
 def run():
- key=os.environ.get('FOOTBALL_DATA_KEY','').strip()
- if not key: raise RuntimeError('FOOTBALL_DATA_KEY fehlt in GitHub Secrets')
- now=dt.datetime.now(dt.timezone.utc); out=[]; errors=[]
- for code,name in LEAGUES.items():
+ now=dt.datetime.now(dt.timezone.utc); key=os.getenv('FOOTBALL_DATA_KEY','').strip(); path=Path('predictions.json')
+ old=json.loads(path.read_text()) if path.exists() else {}; archive=old.get('archive',{}); games=[]; warnings=[]; success=0
+ year=now.year if now.month>=7 else now.year-1; season=f'{year%100:02d}{(year+1)%100:02d}'
+ for code,name in {**LEAGUES,**EXTRA}.items():
   try:
-   res=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',headers={'X-Auth-Token':key},timeout=45)
-   res.raise_for_status(); matches=res.json()['matches']; rows=[]; fixtures=[]
-   for f in matches:
-    kickoff=dt.datetime.fromisoformat(f['utcDate'].replace('Z','+00:00')); h=f['homeTeam']; a=f['awayTeam']; g=f['score']['fullTime']
-    if f['status']=='FINISHED' and kickoff<now and g['home'] is not None and g['away'] is not None: rows.append((kickoff.date(),h['id'],a['id'],g['home'],g['away']))
-    if f['status'] in ('SCHEDULED','TIMED') and now<=kickoff<=now+dt.timedelta(days=14) and h['id'] and a['id']: fixtures.append((f,h,a))
-   if len(rows)<30: raise ValueError('Zu wenig abgeschlossene Spiele der aktuellen Saison')
-   for f,h,a in fixtures: out.append({'league':name,'date':f['utcDate'],'home':h['name'],'away':a['name'],'scores':predict(rows,h['id'],a['id']),'samples':len(rows)})
-  except Exception as e: errors.append(f'{name}: {e}')
- if errors: raise RuntimeError('; '.join(errors))
- Path('predictions.json').write_text(json.dumps({'updated':now.isoformat(),'games':sorted(out,key=lambda x:x['date']),'warnings':errors},ensure_ascii=False,indent=2),encoding='utf-8')
+   rows=[]; fixtures=[]; finals={}
+   if code in LEAGUES:
+    if not key: raise ValueError('FOOTBALL_DATA_KEY fehlt')
+    r=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',headers={'X-Auth-Token':key},timeout=40); r.raise_for_status()
+    for f in r.json()['matches']:
+     t=parse(f['utcDate']); h=f['homeTeam']['name']; a=f['awayTeam']['name']; g=f['score']['fullTime']; ident=f'{code}:{f["id"]}'
+     if not h or not a: continue
+     if f['status']=='FINISHED' and t<now and g['home'] is not None and g['away'] is not None:
+      # For cup matches, regularTime is needed if extra time or penalties occurred.
+      if f['score'].get('duration') not in (None,'REGULAR'):
+       g=f['score'].get('regularTime',{})
+      if g.get('home') is not None and g.get('away') is not None:
+       rows.append((t.date(),h,a,g['home'],g['away'])); finals[ident]=f'{g["home"]}:{g["away"]}'
+     elif f['status'] in ('TIMED','SCHEDULED'): fixtures.append((ident,t,h,a))
+   else:
+    for f in fetch_csv(code,'results',season):
+     day=dt.date.fromisoformat(f['date']); h=f['home']; a=f['away']; ident=f'{code}:{day}:{h}:{a}'
+     if day>=now.date() or not f.get('ft_home','').isdigit() or not f.get('ft_away','').isdigit(): continue
+     x,y=int(f['ft_home']),int(f['ft_away']); rows.append((day,h,a,x,y)); finals[ident]=f'{x}:{y}'
+    for f in fetch_csv(code,'fixtures',season):
+     if not f.get('time'): continue
+     day=dt.date.fromisoformat(f['date']); h=f['home']; a=f['away']; t=dt.datetime.fromisoformat(f"{day}T{f['time']}").replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
+     fixtures.append((f'{code}:{day}:{h}:{a}',t,h,a))
+   for ident,score in finals.items():
+    if ident in archive: archive[ident]['actual']=score
+   if len(rows)<5: raise ValueError('Zu wenige Ergebnisse für ein Modell')
+   for ident,t,h,a in fixtures:
+    if not now<t<=now+dt.timedelta(days=14): continue
+    if not h or not a: continue
+    scores=predict(rows,h,a); item={'id':ident,'league':name,'date':t.isoformat(),'home':h,'away':a,'scores':scores,'samples':len(rows),'source':'football-data.org' if code in LEAGUES else 'open-matchday','generated':now.isoformat()}
+    games.append(item); archive[ident]=item.copy()
+   success+=1
+  except Exception as e:
+   warnings.append(f'{name}: {type(e).__name__} – Datenabruf oder Datenformat fehlgeschlagen')
+   games.extend(g for g in old.get('games',[]) if g['league']==name and parse(g['date'])>now)
+ if not success: raise RuntimeError('Keine Datenquelle erfolgreich: '+ '; '.join(warnings))
+ path.write_text(json.dumps({'updated':now.isoformat(),'games':sorted(games,key=lambda x:x['date']),'warnings':warnings,'archive':archive},ensure_ascii=False,indent=2),encoding='utf-8')
 if __name__=='__main__': run()

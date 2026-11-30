@@ -1,8 +1,2 @@
-# Fußball-KI V4
-Kostenlose Daten: football-data.org, aktuelle Saison, fünf Ligen.
-1. Kostenlos registrieren: https://www.football-data.org/client/register
-2. GitHub Settings > Secrets and variables > Actions: FOOTBALL_DATA_KEY anlegen.
-3. update.py und app.py ersetzen; .github/workflows/update.yml am richtigen Pfad ersetzen.
-4. Actions > Prognosen aktualisieren > Run workflow.
-5. Streamlit: https://share.streamlit.io/ öffnen, Repository, main, app.py wählen.
-Modell: zeitgewichtetes Poisson-Modell, aktuelle Saison; mindestens 30 abgeschlossene Ligaspiele nötig. Keine Ergebnisgarantie. Daten können verzögert sein.
+# Fußball-KI V5
+Ersetze app.py, update.py, requirements.txt und .github/workflows/update.yml. Bestehende predictions.json behalten. FOOTBALL_DATA_KEY bleibt unverändert. Starte Actions manuell. Streamlit verwendet weiterhin app.py. Keine neuen Schlüssel nötig. Workflow stündlich, Daten von open-matchday nur täglich. Pokal-CSV kann Verlängerung enthalten; Trefferquote für diese Spiele daher nicht unbedingt mit 90-Minuten-Ergebnissen vergleichbar. Fehlende Anstoßzeiten werden ausgelassen. Archiv speichert letzte Prognose vor Anpfiff, beginnt bei V5. Keine historischen Kombis gespeichert. Daten nur für nicht kommerzielle Nutzung, Bedingungen der Anbieter beachten. GitHub Actions Kontingent prüfen. Modell ist eine einfache Poisson-Schätzung ohne xG oder Verletzungen; Pokalspiele mit wenigen Daten sind besonders unsicher.
