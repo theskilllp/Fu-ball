@@ -3,8 +3,8 @@ from pathlib import Path
 from datetime import datetime,timedelta,timezone
 from zoneinfo import ZoneInfo
 import streamlit as st
-st.set_page_config(page_title='Fußball-KI V5',page_icon='⚽',layout='wide')
-st.title('⚽ Fußball-KI V5')
+st.set_page_config(page_title='Fußball-KI V5.1',page_icon='⚽',layout='wide')
+st.title('⚽ Fußball-KI V5.1')
 st.caption('Statistische Prognosen • keine Ergebnisgarantie • Pokalergebnisse je nach Datenquelle')
 p=Path(__file__).with_name('predictions.json')
 if not p.exists(): st.info('Bitte zuerst GitHub Actions starten.'); st.stop()
@@ -17,7 +17,7 @@ selected=st.multiselect('Wettbewerbe',leagues,default=leagues); period=st.select
 games=[g for g in d['games'] if g['league'] in selected and date(g)>now and (period=='14 Tage' or date(g).date()==today+timedelta(days=int(period=='Morgen')))]
 def header(g):
  st.caption(g['league']+' · '+date(g).strftime('%d.%m.%Y %H:%M')+' · '+g.get('source','football-data.org')); st.markdown('**'+g['home']+' – '+g['away']+'**')
-a,b,c=st.tabs(['Einzelspiele','2er-Kombis','Tipp-Archiv'])
+a,b,c,e=st.tabs(['Einzelspiele','2er-Kombis','Tipp-Archiv','Rückwärtstest'])
 with a:
  if not games: st.info('Keine kommenden Spiele im gewählten Zeitraum.')
  for g in games:
@@ -44,4 +44,34 @@ with c:
   with st.container(border=True):
    header(g); actual=g.get('actual'); tip=g['scores'][0]['score']; st.write(f'Tipp: {tip} · Ergebnis: {actual or "Ausstehend"}');
    if actual: (st.success if actual==tip else st.error)('Richtig' if actual==tip else 'Falsch')
+with e:
+ st.subheader('Historischer Rückwärtstest')
+ st.caption('Nachträglich simulierte Prognosen, keine damals gespeicherten Tipps. Nur Ergebnisse früherer Kalendertage fließen in das Modell ein. Pokal-CSV kann Verlängerung enthalten.')
+ days=st.radio('Testzeitraum (Tage)',[7,30,90],index=1,horizontal=True)
+ all_tests=[g for league,items in d.get('backtest',{}).items() if league in selected for g in items]
+ cutoff=(now.date()-timedelta(days=days)).isoformat()
+ tests=[g for g in all_tests if g['day']>=cutoff]
+ def hit(g): return g['actual']==g['scores'][0]['score']
+ def top5(g): return g['actual'] in [s['score'] for s in g['scores']]
+ def rate(n,total): return f'{n/total:.1%} ({n}/{total})' if total else 'Keine Daten'
+ # Reconstruct five distinct pairs per day using predictions only, never actual scores.
+ combos=[]
+ for day in sorted({g['day'] for g in tests}):
+  daily=[g for g in tests if g['day']==day]
+  pairs=[(x,y) for x,y in itertools.combinations(daily,2) if len({team(x['home']),team(x['away']),team(y['home']),team(y['away'])})==4]
+  pairs.sort(key=lambda t:(-t[0]['scores'][0]['p']*t[1]['scores'][0]['p'],t[0]['id'],t[1]['id']))
+  combos.extend(pairs[:5])
+ m1,m2,m3,m4=st.columns(4)
+ m1.metric('Spiele',len(tests)); m2.metric('Top 1',rate(sum(map(hit,tests)),len(tests))); m3.metric('Top 5',rate(sum(map(top5,tests)),len(tests))); m4.metric('2er-Kombis',rate(sum(hit(x) and hit(y) for x,y in combos),len(combos)))
+ st.caption('Kombitest: bis zu fünf Paare pro Spieltag aus den verfügbaren abgeschlossenen Spielen, nach Modellwahrscheinlichkeit sortiert. Kein exakter Nachbau der damaligen 14-Tage-Vorschau; fehlende oder verschobene Spiele können die Auswahl beeinflussen.')
+ if not tests: st.info('Keine historischen Testdaten. Starte GitHub Actions und prüfe die Datenquellen.')
+ else:
+  st.subheader('Trefferquote nach Wettbewerb')
+  st.dataframe([{'Wettbewerb':l,'Spiele':len(gs),'Top 1':rate(sum(map(hit,gs)),len(gs)),'Top 5':rate(sum(map(top5,gs)),len(gs))} for l in selected if (gs:=[g for g in tests if g['league']==l])],hide_index=True)
+  st.subheader('Einzelspiele')
+  search=st.text_input('Mannschaft suchen')
+  filtered=[g for g in tests if search.casefold() in (g['home']+' '+g['away']).casefold()]
+  st.dataframe([{'Datum':g['day'],'Liga':g['league'],'Heim':g['home'],'Auswärts':g['away'],'KI Top 5':' / '.join(f"{s['score']} ({s['p']:.2f} %)" for s in g['scores']),'Ergebnis':g['actual'],'Top 1':'🟢 Richtig' if hit(g) else '🔴 Falsch','Top 5':'🟢 Richtig' if top5(g) else '🔴 Falsch'} for g in sorted(filtered,key=lambda g:g['day'],reverse=True)],hide_index=True)
+  st.subheader('Historische 2er-Kombis')
+  st.dataframe([{'Datum':x['day'],'Spiel 1':x['home']+' – '+x['away'],'Tipp 1':x['scores'][0]['score'],'Ergebnis 1':x['actual'],'Spiel 2':y['home']+' – '+y['away'],'Tipp 2':y['scores'][0]['score'],'Ergebnis 2':y['actual'],'Modell %':round(x['scores'][0]['p']*y['scores'][0]['p']/100,2),'Treffer':'🟢 Beide richtig' if hit(x) and hit(y) else '🔴 Falsch'} for x,y in reversed(combos)],hide_index=True)
 st.markdown('Daten: [football-data.org](https://www.football-data.org/) und [open-matchday](https://github.com/oladeeayo/open-matchday) (nicht kommerziell, täglich aktualisiert).')

@@ -28,11 +28,11 @@ def fetch_csv(folder,kind,season):
  r=requests.get(f'{BASE}/{folder}/{kind}_{season}.csv',timeout=40); r.raise_for_status(); return list(csv.DictReader(io.StringIO(r.text)))
 def run():
  now=dt.datetime.now(dt.timezone.utc); key=os.getenv('FOOTBALL_DATA_KEY','').strip(); path=Path('predictions.json')
- old=json.loads(path.read_text()) if path.exists() else {}; archive=old.get('archive',{}); games=[]; warnings=[]; success=0
+ old=json.loads(path.read_text()) if path.exists() else {}; archive=old.get('archive',{}); games=[]; warnings=[]; success=0; historical=old.get("backtest",{})
  year=now.year if now.month>=7 else now.year-1; season=f'{year%100:02d}{(year+1)%100:02d}'
  for code,name in {**LEAGUES,**EXTRA}.items():
   try:
-   rows=[]; fixtures=[]; finals={}
+   rows=[]; fixtures=[]; finals={}; completed=[]
    if code in LEAGUES:
     if not key: raise ValueError('FOOTBALL_DATA_KEY fehlt')
     r=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',headers={'X-Auth-Token':key},timeout=40); r.raise_for_status()
@@ -44,17 +44,25 @@ def run():
       if f['score'].get('duration') not in (None,'REGULAR'):
        g=f['score'].get('regularTime',{})
       if g.get('home') is not None and g.get('away') is not None:
-       rows.append((t.date(),h,a,g['home'],g['away'])); finals[ident]=f'{g["home"]}:{g["away"]}'
+       rows.append((t.date(),h,a,g['home'],g['away'])); finals[ident]=f'{g["home"]}:{g["away"]}'; completed.append((ident,t.date(),h,a,finals[ident]))
      elif f['status'] in ('TIMED','SCHEDULED'): fixtures.append((ident,t,h,a))
    else:
     for f in fetch_csv(code,'results',season):
      day=dt.date.fromisoformat(f['date']); h=f['home']; a=f['away']; ident=f'{code}:{day}:{h}:{a}'
      if day>=now.date() or not f.get('ft_home','').isdigit() or not f.get('ft_away','').isdigit(): continue
-     x,y=int(f['ft_home']),int(f['ft_away']); rows.append((day,h,a,x,y)); finals[ident]=f'{x}:{y}'
+     x,y=int(f['ft_home']),int(f['ft_away']); rows.append((day,h,a,x,y)); finals[ident]=f'{x}:{y}'; completed.append((ident,day,h,a,finals[ident]))
     for f in fetch_csv(code,'fixtures',season):
      if not f.get('time'): continue
      day=dt.date.fromisoformat(f['date']); h=f['home']; a=f['away']; t=dt.datetime.fromisoformat(f"{day}T{f['time']}").replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
      fixtures.append((f'{code}:{day}:{h}:{a}',t,h,a))
+   # Conservative cutoff: only results from earlier UTC calendar days.
+   tested=[]
+   for ident,day,h,a,actual in completed:
+    if not now.date()-dt.timedelta(days=90)<=day<now.date(): continue
+    past=[r for r in rows if r[0]<day]
+    if len(past)<5: continue
+    tested.append({'id':ident,'league':name,'day':day.isoformat(),'home':h,'away':a,'actual':actual,'scores':predict(past,h,a),'samples':len(past)})
+   historical[name]=tested
    for ident,score in finals.items():
     if ident in archive: archive[ident]['actual']=score
    if len(rows)<5: raise ValueError('Zu wenige Ergebnisse für ein Modell')
@@ -68,5 +76,5 @@ def run():
    warnings.append(f'{name}: {type(e).__name__} – Datenabruf oder Datenformat fehlgeschlagen')
    games.extend(g for g in old.get('games',[]) if g['league']==name and parse(g['date'])>now)
  if not success: raise RuntimeError('Keine Datenquelle erfolgreich: '+ '; '.join(warnings))
- path.write_text(json.dumps({'updated':now.isoformat(),'games':sorted(games,key=lambda x:x['date']),'warnings':warnings,'archive':archive},ensure_ascii=False,indent=2),encoding='utf-8')
+ path.write_text(json.dumps({'updated':now.isoformat(),'games':sorted(games,key=lambda x:x['date']),'warnings':warnings,'archive':archive,'backtest':historical},ensure_ascii=False,indent=2),encoding='utf-8')
 if __name__=='__main__': run()
