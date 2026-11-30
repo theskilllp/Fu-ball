@@ -3,3 +3,6 @@ Ersetze app.py, update.py, requirements.txt und .github/workflows/update.yml. Be
 
 ## V5.1 Rückwärtstest
 Vierter Reiter mit 7/30/90 Tagen, Top-1/Top-5, Liga-Auswertung, Teamsuche und bis zu fünf simulierten 2er-Paaren je Kalendertag. Nur Ergebnisse früherer Kalendertage werden für die Prognose verwendet. Mindestens fünf frühere Spiele pro Wettbewerb erforderlich. Nur verfügbare Saisonhistorie; keine Garantie auf 90 Tage. Kombis werden aus verfügbaren abgeschlossenen Spielen rekonstruiert, nicht aus archivierten damaligen Spielplänen. Keine Live-API-Prüfung. Bei Pokal-CSV ist die 90-Minuten-Definition nicht gesichert. Die vier zusätzlichen Quellen bleiben experimentell. Bestehende predictions.json behalten. Workflow am richtigen Pfad belassen.
+
+## V6
+Zusätzlich model.py und .streamlit/config.toml hochladen. Fünf Modellvarianten (kein trainiertes ML), automatischer Vergleich mit zeitlich getrennten Spieltagen, Auswahl nach bisheriger Top-1-Quote ab 30 Testspielen, davor Ensemble. Modellvergleich ist keine unabhängige Bestätigung des ausgewählten Gewinners. Keine Verletzungsdaten, Logos oder xG. Live-Quellen nicht geprüft. Alte predictions.json behalten.
