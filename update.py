@@ -33,13 +33,14 @@ def run():
  year=now.year if now.month>=7 else now.year-1; season=f'{year%100:02d}{(year+1)%100:02d}'
  for code,name in {**LEAGUES,**EXTRA}.items():
   try:
-   rows=[]; fixtures=[]; finals={}; completed=[]
+   rows=[]; fixtures=[]; finals={}; completed=[]; crests={}
    if code in LEAGUES:
     if not key: raise ValueError('FOOTBALL_DATA_KEY fehlt')
     r=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',headers={'X-Auth-Token':key},timeout=40); r.raise_for_status()
     for f in r.json()['matches']:
      t=parse(f['utcDate']); h=f['homeTeam']['name']; a=f['awayTeam']['name']; g=f['score']['fullTime']; ident=f'{code}:{f["id"]}'
      if not h or not a: continue
+     crests[h]=f['homeTeam'].get('crest'); crests[a]=f['awayTeam'].get('crest')
      if f['status']=='FINISHED' and t<now and g['home'] is not None and g['away'] is not None:
       # For cup matches, regularTime is needed if extra time or penalties occurred.
       if f['score'].get('duration') not in (None,'REGULAR'):
@@ -66,7 +67,7 @@ def run():
    for ident,t,h,a in fixtures:
     if not now<t<=now+dt.timedelta(days=14): continue
     if not h or not a: continue
-    scores=top(distributions(rows,h,a)[selected]); item={'id':ident,'league':name,'date':t.isoformat(),'home':h,'away':a,'scores':scores,'samples':len(rows),'model':selected,'source':'football-data.org' if code in LEAGUES else 'open-matchday','generated':now.isoformat()}
+    scores=top(distributions(rows,h,a)[selected]); item={'id':ident,'league':name,'date':t.isoformat(),'home':h,'away':a,'scores':scores,'samples':len(rows),'model':selected,'source':'football-data.org' if code in LEAGUES else 'open-matchday','generated':now.isoformat(),'home_crest':crests.get(h),'away_crest':crests.get(a)}
     games.append(item); archive[ident]=item.copy()
    success+=1
   except Exception as e:

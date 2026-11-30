@@ -6,3 +6,6 @@ Vierter Reiter mit 7/30/90 Tagen, Top-1/Top-5, Liga-Auswertung, Teamsuche und bi
 
 ## V6
 Zusätzlich model.py und .streamlit/config.toml hochladen. Fünf Modellvarianten (kein trainiertes ML), automatischer Vergleich mit zeitlich getrennten Spieltagen, Auswahl nach bisheriger Top-1-Quote ab 30 Testspielen, davor Ensemble. Modellvergleich ist keine unabhängige Bestätigung des ausgewählten Gewinners. Keine Verletzungsdaten, Logos oder xG. Live-Quellen nicht geprüft. Alte predictions.json behalten.
+
+## V6.1
+Rot-weiße PNG-Spielkarten für Einzelspiele und Kombis. Wappen aus football-data.org, sofern als unterstütztes Rasterbild verfügbar; sonst Initialen. Archiv und Analyse bleiben Tabellen. Alle bisherigen Dateien inklusive versteckter Ordner aktualisieren, predictions.json behalten.
