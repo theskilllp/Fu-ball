@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:47:21.456461+00:00",
+  "updated": "2026-11-30T15:48:06.688828+00:00",
   "games": [
     {
       "id": "TUR_1_super-lig:2026-11-30:Göztepe:Trabzonspor",
@@ -32,7 +32,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "SA:558516",
@@ -65,7 +67,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/102.png"
     },
     {
       "id": "TUR_1_super-lig:2026-11-30:Besiktas:Galatasaray",
@@ -98,7 +102,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "SA:558510",
@@ -131,7 +137,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/98.png"
     },
     {
       "id": "PD:564763",
@@ -164,7 +172,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/80.png",
+      "away_crest": "https://crests.football-data.org/82.png"
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Holstein Kiel:FC Cologne",
@@ -197,7 +207,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:VfB Stuttgart:Dynamo Dresden",
@@ -230,7 +242,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PL:560668",
@@ -263,7 +277,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1076.png",
+      "away_crest": "https://crests.football-data.org/349.png"
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Bayern Munich:Hertha Berlin",
@@ -296,7 +312,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Borussia Mönchengladbach:SV Darmstadt 98",
@@ -329,7 +347,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564855",
@@ -362,7 +382,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/86.png"
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Bayer Leverkusen:RB Leipzig",
@@ -395,7 +417,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Kaiserslautern:SC Freiburg",
@@ -428,7 +452,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PL:560663",
@@ -461,7 +487,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/71.png"
     },
     {
       "id": "PL:560664",
@@ -494,7 +522,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/322.png",
+      "away_crest": "https://crests.football-data.org/351.png"
     },
     {
       "id": "PL:560665",
@@ -527,7 +557,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/354.png"
     },
     {
       "id": "PL:560669",
@@ -560,7 +592,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/341.png"
     },
     {
       "id": "PL:560666",
@@ -593,7 +627,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_crest": "https://crests.football-data.org/62.png"
     },
     {
       "id": "PL:560667",
@@ -626,7 +662,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/402.png",
+      "away_crest": "https://crests.football-data.org/57.png"
     },
     {
       "id": "PL:560670",
@@ -659,7 +697,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/67.png",
+      "away_crest": "https://crests.football-data.org/66.png"
     },
     {
       "id": "PL:560671",
@@ -692,7 +732,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/397.png"
     },
     {
       "id": "PD:564857",
@@ -725,7 +767,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/78.png"
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Eintracht Frankfurt:Borussia Dortmund",
@@ -758,7 +802,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "GER_CUP_dfb-pokal:2026-12-02:VfL Bochum:FC Augsburg",
@@ -791,7 +837,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PL:560662",
@@ -824,7 +872,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/63.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-04:Galatasaray:Çaykur Rizespor",
@@ -857,7 +907,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565882",
@@ -890,7 +942,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5.png",
+      "away_crest": "https://crests.football-data.org/29.png"
     },
     {
       "id": "SA:558502",
@@ -923,7 +977,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/103.png",
+      "away_crest": "https://crests.football-data.org/100.png"
     },
     {
       "id": "FL1:559609",
@@ -956,7 +1012,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/511.png",
+      "away_crest": "https://crests.football-data.org/524.png"
     },
     {
       "id": "PD:564770",
@@ -989,7 +1047,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/263.png",
+      "away_crest": "https://crests.football-data.org/80.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-05:Konyaspor:Gaziantep",
@@ -1022,7 +1082,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PL:560676",
@@ -1055,7 +1117,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/64.png"
     },
     {
       "id": "PD:564772",
@@ -1088,7 +1152,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5335.png",
+      "away_crest": "https://crests.football-data.org/560.png"
     },
     {
       "id": "SA:558507",
@@ -1121,7 +1187,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5911.png",
+      "away_crest": "https://crests.football-data.org/7397.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-05:Amedspor:Alanyaspor",
@@ -1154,7 +1222,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565875",
@@ -1187,7 +1257,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/28.png",
+      "away_crest": "https://crests.football-data.org/7.png"
     },
     {
       "id": "BL1:565877",
@@ -1220,7 +1292,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/3.png",
+      "away_crest": "https://crests.football-data.org/18.png"
     },
     {
       "id": "BL1:565879",
@@ -1253,7 +1327,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/721.png",
+      "away_crest": "https://crests.football-data.org/15.png"
     },
     {
       "id": "BL1:565881",
@@ -1286,7 +1362,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/17.png",
+      "away_crest": "https://crests.football-data.org/2.png"
     },
     {
       "id": "BL1:565883",
@@ -1319,7 +1397,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/16.png",
+      "away_crest": "https://crests.football-data.org/1.png"
     },
     {
       "id": "PL:560673",
@@ -1352,7 +1432,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/66.png",
+      "away_crest": "https://crests.football-data.org/1076.png"
     },
     {
       "id": "PL:560674",
@@ -1385,7 +1467,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/349.png"
     },
     {
       "id": "PL:560678",
@@ -1418,7 +1502,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/322.png"
     },
     {
       "id": "PL:560679",
@@ -1451,7 +1537,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_crest": "https://crests.football-data.org/354.png"
     },
     {
       "id": "PD:564777",
@@ -1484,7 +1572,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/88.png"
     },
     {
       "id": "FL1:559606",
@@ -1517,7 +1607,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/521.png",
+      "away_crest": "https://crests.football-data.org/519.png"
     },
     {
       "id": "SA:558501",
@@ -1550,7 +1642,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/108.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-05:Istanbul Basaksehir:Fenerbahçe",
@@ -1583,7 +1677,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565878",
@@ -1616,7 +1712,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/19.png",
+      "away_crest": "https://crests.football-data.org/12.png"
     },
     {
       "id": "PL:560680",
@@ -1649,7 +1747,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/351.png",
+      "away_crest": "https://crests.football-data.org/397.png"
     },
     {
       "id": "PD:564776",
@@ -1682,7 +1782,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/92.png"
     },
     {
       "id": "SA:558508",
@@ -1715,7 +1817,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/5890.png"
     },
     {
       "id": "FL1:559604",
@@ -1748,7 +1852,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/548.png",
+      "away_crest": "https://crests.football-data.org/532.png"
     },
     {
       "id": "FL1:559605",
@@ -1781,7 +1887,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/546.png",
+      "away_crest": "https://crests.football-data.org/533.png"
     },
     {
       "id": "FL1:559610",
@@ -1814,7 +1922,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/576.png",
+      "away_crest": "https://crests.football-data.org/525.png"
     },
     {
       "id": "FL1:559611",
@@ -1847,7 +1957,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1045.png",
+      "away_crest": "https://crests.football-data.org/535.png"
     },
     {
       "id": "PL:560677",
@@ -1880,7 +1992,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/402.png",
+      "away_crest": "https://crests.football-data.org/65.png"
     },
     {
       "id": "PD:564773",
@@ -1913,7 +2027,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/558.png"
     },
     {
       "id": "SA:558499",
@@ -1946,7 +2062,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/107.png",
+      "away_crest": "https://crests.football-data.org/586.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-06:Erzurumspor:Kocaelispor",
@@ -1979,7 +2097,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564768",
@@ -2012,7 +2132,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/79.png",
+      "away_crest": "https://crests.football-data.org/285.png"
     },
     {
       "id": "PL:560675",
@@ -2045,7 +2167,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/67.png",
+      "away_crest": "https://crests.football-data.org/71.png"
     },
     {
       "id": "PL:560681",
@@ -2078,7 +2202,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/62.png",
+      "away_crest": "https://crests.football-data.org/63.png"
     },
     {
       "id": "SA:558504",
@@ -2111,7 +2237,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/110.png",
+      "away_crest": "https://crests.football-data.org/102.png"
     },
     {
       "id": "FL1:559603",
@@ -2144,7 +2272,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/531.png",
+      "away_crest": "https://crests.football-data.org/523.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-06:Besiktas:Samsunspor",
@@ -2177,7 +2307,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "TUR_1_super-lig:2026-12-06:Gençlerbirligi:Eyüpspor",
@@ -2210,7 +2342,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565876",
@@ -2243,7 +2377,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/6.png",
+      "away_crest": "https://crests.football-data.org/4.png"
     },
     {
       "id": "PD:564775",
@@ -2276,7 +2412,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/77.png",
+      "away_crest": "https://crests.football-data.org/86.png"
     },
     {
       "id": "FL1:559608",
@@ -2309,7 +2447,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/529.png",
+      "away_crest": "https://crests.football-data.org/512.png"
     },
     {
       "id": "BL1:565880",
@@ -2342,7 +2482,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/719.png",
+      "away_crest": "https://crests.football-data.org/10.png"
     },
     {
       "id": "PL:560672",
@@ -2375,7 +2517,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/57.png"
     },
     {
       "id": "SA:558500",
@@ -2408,7 +2552,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/109.png",
+      "away_crest": "https://crests.football-data.org/115.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-06:Trabzonspor:Çorum",
@@ -2441,7 +2587,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564774",
@@ -2474,7 +2622,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/82.png",
+      "away_crest": "https://crests.football-data.org/95.png"
     },
     {
       "id": "SA:558505",
@@ -2507,7 +2657,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/98.png",
+      "away_crest": "https://crests.football-data.org/112.png"
     },
     {
       "id": "FL1:559607",
@@ -2540,7 +2692,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/516.png",
+      "away_crest": "https://crests.football-data.org/522.png"
     },
     {
       "id": "PD:564771",
@@ -2573,7 +2727,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/90.png"
     },
     {
       "id": "SA:558506",
@@ -2606,7 +2762,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/454.png",
+      "away_crest": "https://crests.football-data.org/471.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-07:Kasimpasa:Göztepe",
@@ -2639,7 +2797,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "SA:558503",
@@ -2672,7 +2832,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/104.png"
     },
     {
       "id": "PD:564769",
@@ -2705,7 +2867,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/559.png",
+      "away_crest": "https://crests.football-data.org/84.png"
     },
     {
       "id": "CL:575413",
@@ -3101,7 +3265,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/77.png"
     },
     {
       "id": "CL:575280",
@@ -3365,7 +3531,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:AZ Alkmaar:Sturm Graz",
@@ -3398,7 +3566,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Anderlecht:Hoffenheim",
@@ -3431,7 +3601,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Ararat-Armenia:N.E.C.",
@@ -3464,7 +3636,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Celje:Olympiacos",
@@ -3497,7 +3671,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:H. Beer-Sheva:Juventus",
@@ -3530,7 +3706,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Jagiellonia:Crystal Palace",
@@ -3563,7 +3741,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Marseille:Celta",
@@ -3596,7 +3776,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Omonia:Celtic",
@@ -3629,7 +3811,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Rennes:GNK Dinamo",
@@ -3662,7 +3846,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Brann:Braga",
@@ -3695,7 +3881,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Copenhagen:Lugano",
@@ -3728,7 +3916,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Freiburg:Panathinaikos",
@@ -3761,7 +3951,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Getafe:Inter Escaldes",
@@ -3794,7 +3986,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Iberia Tbilisi:Crvena Zvezda",
@@ -3827,7 +4021,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:KuPS Kuopio:CSKA Sofia",
@@ -3860,7 +4056,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:L. Red Imps:Midtjylland",
@@ -3893,7 +4091,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Riga:Atalanta",
@@ -3926,7 +4126,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Trabzonspor:Jablonec",
@@ -3959,7 +4161,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Benfica:OFI Crete",
@@ -3992,7 +4196,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Bournemouth:Viktoria Plzen",
@@ -4025,7 +4231,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Lech Poznan:Ferencváros",
@@ -4058,7 +4266,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Leverkusen:Besiktas",
@@ -4091,7 +4301,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Levski Sofia:Lillestrøm",
@@ -4124,7 +4336,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Lyon:Union SG",
@@ -4157,7 +4371,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Milan:Sunderland",
@@ -4190,7 +4406,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Real Sociedad:Torreense",
@@ -4223,7 +4441,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_europa-league:2026-12-10:Salzburg:Sparta Praha",
@@ -4256,7 +4476,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Aarhus:Twente",
@@ -4289,7 +4511,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Brighton:Monaco",
@@ -4322,7 +4546,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Egnatia:Kauno Žalgiris",
@@ -4355,7 +4581,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Hajduk Split:Nordsjælland",
@@ -4388,7 +4616,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Hearts:Borac",
@@ -4421,7 +4651,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Mjällby:Pafos",
@@ -4454,7 +4686,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Sint-Truidense:Ajax",
@@ -4487,7 +4721,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "UEFA_1_conference-league:2026-12-10:Thun:Gent",
@@ -4520,7 +4756,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "TUR_1_super-lig:2026-12-11:Çorum:Amedspor",
@@ -4553,7 +4791,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565888",
@@ -4586,7 +4826,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/7.png",
+      "away_crest": "https://crests.football-data.org/6.png"
     },
     {
       "id": "SA:558491",
@@ -4619,7 +4861,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/115.png",
+      "away_crest": "https://crests.football-data.org/470.png"
     },
     {
       "id": "FL1:559602",
@@ -4652,7 +4896,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/519.png",
+      "away_crest": "https://crests.football-data.org/511.png"
     },
     {
       "id": "PD:564783",
@@ -4685,7 +4931,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/285.png",
+      "away_crest": "https://crests.football-data.org/559.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-12:Erzurumspor:Kasimpasa",
@@ -4718,7 +4966,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564782",
@@ -4751,7 +5001,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/88.png",
+      "away_crest": "https://crests.football-data.org/263.png"
     },
     {
       "id": "SA:558494",
@@ -4784,7 +5036,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/454.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-12:Alanyaspor:Samsunspor",
@@ -4817,7 +5071,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565884",
@@ -4850,7 +5106,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/29.png",
+      "away_crest": "https://crests.football-data.org/719.png"
     },
     {
       "id": "BL1:565886",
@@ -4883,7 +5141,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/10.png",
+      "away_crest": "https://crests.football-data.org/28.png"
     },
     {
       "id": "BL1:565887",
@@ -4916,7 +5176,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/4.png",
+      "away_crest": "https://crests.football-data.org/16.png"
     },
     {
       "id": "BL1:565890",
@@ -4949,7 +5211,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1.png",
+      "away_crest": "https://crests.football-data.org/721.png"
     },
     {
       "id": "PL:560686",
@@ -4982,7 +5246,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/349.png",
+      "away_crest": "https://crests.football-data.org/67.png"
     },
     {
       "id": "PL:560690",
@@ -5015,7 +5281,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/341.png"
     },
     {
       "id": "PL:560691",
@@ -5048,7 +5316,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/63.png",
+      "away_crest": "https://crests.football-data.org/402.png"
     },
     {
       "id": "PD:564784",
@@ -5081,7 +5351,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/87.png"
     },
     {
       "id": "FL1:559596",
@@ -5114,7 +5386,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/524.png",
+      "away_crest": "https://crests.football-data.org/1045.png"
     },
     {
       "id": "SA:558492",
@@ -5147,7 +5421,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/471.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-12:Eyüpspor:Galatasaray",
@@ -5180,7 +5456,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565892",
@@ -5213,7 +5491,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/18.png",
+      "away_crest": "https://crests.football-data.org/19.png"
     },
     {
       "id": "PL:560689",
@@ -5246,7 +5526,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/61.png"
     },
     {
       "id": "PD:564779",
@@ -5279,7 +5561,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/84.png",
+      "away_crest": "https://crests.football-data.org/81.png"
     },
     {
       "id": "SA:558490",
@@ -5312,7 +5596,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/7397.png",
+      "away_crest": "https://crests.football-data.org/103.png"
     },
     {
       "id": "FL1:559595",
@@ -5345,7 +5631,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/522.png",
+      "away_crest": "https://crests.football-data.org/546.png"
     },
     {
       "id": "FL1:559597",
@@ -5378,7 +5666,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/532.png",
+      "away_crest": "https://crests.football-data.org/576.png"
     },
     {
       "id": "FL1:559598",
@@ -5411,7 +5701,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/512.png",
+      "away_crest": "https://crests.football-data.org/531.png"
     },
     {
       "id": "FL1:559599",
@@ -5444,7 +5736,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/533.png",
+      "away_crest": "https://crests.football-data.org/535.png"
     },
     {
       "id": "PD:564785",
@@ -5477,7 +5771,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/90.png",
+      "away_crest": "https://crests.football-data.org/5335.png"
     },
     {
       "id": "SA:558498",
@@ -5510,7 +5806,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/110.png",
+      "away_crest": "https://crests.football-data.org/100.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-13:Kocaelispor:Gençlerbirligi",
@@ -5543,7 +5841,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564787",
@@ -5576,7 +5876,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/95.png"
     },
     {
       "id": "PL:560682",
@@ -5609,7 +5911,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/71.png",
+      "away_crest": "https://crests.football-data.org/351.png"
     },
     {
       "id": "PL:560685",
@@ -5642,7 +5946,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/397.png",
+      "away_crest": "https://crests.football-data.org/62.png"
     },
     {
       "id": "PL:560688",
@@ -5675,7 +5981,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/57.png",
+      "away_crest": "https://crests.football-data.org/bournemouth.png"
     },
     {
       "id": "SA:558495",
@@ -5708,7 +6016,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/108.png",
+      "away_crest": "https://crests.football-data.org/586.png"
     },
     {
       "id": "FL1:559601",
@@ -5741,7 +6051,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/525.png",
+      "away_crest": "https://crests.football-data.org/521.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-13:Göztepe:Konyaspor",
@@ -5774,7 +6086,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "TUR_1_super-lig:2026-12-13:Çaykur Rizespor:Istanbul Basaksehir",
@@ -5807,7 +6121,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "BL1:565889",
@@ -5840,7 +6156,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/17.png"
     },
     {
       "id": "PD:564781",
@@ -5873,7 +6191,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/560.png",
+      "away_crest": "https://crests.football-data.org/77.png"
     },
     {
       "id": "FL1:559600",
@@ -5906,7 +6226,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/529.png",
+      "away_crest": "https://crests.football-data.org/548.png"
     },
     {
       "id": "BL1:565891",
@@ -5939,7 +6261,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/2.png",
+      "away_crest": "https://crests.football-data.org/5.png"
     },
     {
       "id": "PL:560687",
@@ -5972,7 +6296,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1076.png",
+      "away_crest": "https://crests.football-data.org/58.png"
     },
     {
       "id": "SA:558493",
@@ -6005,7 +6331,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/112.png",
+      "away_crest": "https://crests.football-data.org/99.png"
     },
     {
       "id": "TUR_1_super-lig:2026-12-13:Fenerbahçe:Trabzonspor",
@@ -6038,7 +6366,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     {
       "id": "PD:564786",
@@ -6071,7 +6401,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/82.png"
     },
     {
       "id": "BL1:565885",
@@ -6104,7 +6436,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/12.png",
+      "away_crest": "https://crests.football-data.org/3.png"
     },
     {
       "id": "PL:560683",
@@ -6137,7 +6471,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/354.png",
+      "away_crest": "https://crests.football-data.org/66.png"
     },
     {
       "id": "SA:558489",
@@ -6170,7 +6506,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/98.png"
     },
     {
       "id": "FL1:559594",
@@ -6203,7 +6541,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/523.png",
+      "away_crest": "https://crests.football-data.org/516.png"
     },
     {
       "id": "PD:564780",
@@ -6236,10 +6576,14 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/86.png",
+      "away_crest": "https://crests.football-data.org/79.png"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Champions League: HTTPError – Datenabruf oder Datenformat fehlgeschlagen"
+  ],
   "archive": {
     "BL1:565882": {
       "id": "BL1:565882",
@@ -6272,7 +6616,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5.png",
+      "away_crest": "https://crests.football-data.org/29.png"
     },
     "BL1:565875": {
       "id": "BL1:565875",
@@ -6305,7 +6651,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/28.png",
+      "away_crest": "https://crests.football-data.org/7.png"
     },
     "BL1:565877": {
       "id": "BL1:565877",
@@ -6338,7 +6686,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/3.png",
+      "away_crest": "https://crests.football-data.org/18.png"
     },
     "BL1:565879": {
       "id": "BL1:565879",
@@ -6371,7 +6721,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/721.png",
+      "away_crest": "https://crests.football-data.org/15.png"
     },
     "BL1:565881": {
       "id": "BL1:565881",
@@ -6404,7 +6756,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/17.png",
+      "away_crest": "https://crests.football-data.org/2.png"
     },
     "BL1:565883": {
       "id": "BL1:565883",
@@ -6437,7 +6791,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/16.png",
+      "away_crest": "https://crests.football-data.org/1.png"
     },
     "BL1:565878": {
       "id": "BL1:565878",
@@ -6470,7 +6826,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/19.png",
+      "away_crest": "https://crests.football-data.org/12.png"
     },
     "BL1:565876": {
       "id": "BL1:565876",
@@ -6503,7 +6861,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/6.png",
+      "away_crest": "https://crests.football-data.org/4.png"
     },
     "BL1:565880": {
       "id": "BL1:565880",
@@ -6536,7 +6896,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/719.png",
+      "away_crest": "https://crests.football-data.org/10.png"
     },
     "BL1:565888": {
       "id": "BL1:565888",
@@ -6569,7 +6931,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/7.png",
+      "away_crest": "https://crests.football-data.org/6.png"
     },
     "BL1:565884": {
       "id": "BL1:565884",
@@ -6602,7 +6966,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/29.png",
+      "away_crest": "https://crests.football-data.org/719.png"
     },
     "BL1:565886": {
       "id": "BL1:565886",
@@ -6635,7 +7001,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/10.png",
+      "away_crest": "https://crests.football-data.org/28.png"
     },
     "BL1:565887": {
       "id": "BL1:565887",
@@ -6668,7 +7036,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/4.png",
+      "away_crest": "https://crests.football-data.org/16.png"
     },
     "BL1:565890": {
       "id": "BL1:565890",
@@ -6701,7 +7071,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1.png",
+      "away_crest": "https://crests.football-data.org/721.png"
     },
     "BL1:565892": {
       "id": "BL1:565892",
@@ -6734,7 +7106,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/18.png",
+      "away_crest": "https://crests.football-data.org/19.png"
     },
     "BL1:565889": {
       "id": "BL1:565889",
@@ -6767,7 +7141,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/15.png",
+      "away_crest": "https://crests.football-data.org/17.png"
     },
     "BL1:565891": {
       "id": "BL1:565891",
@@ -6800,7 +7176,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/2.png",
+      "away_crest": "https://crests.football-data.org/5.png"
     },
     "BL1:565885": {
       "id": "BL1:565885",
@@ -6833,7 +7211,9 @@
       "samples": 99,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/12.png",
+      "away_crest": "https://crests.football-data.org/3.png"
     },
     "PL:560668": {
       "id": "PL:560668",
@@ -6866,7 +7246,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1076.png",
+      "away_crest": "https://crests.football-data.org/349.png"
     },
     "PL:560663": {
       "id": "PL:560663",
@@ -6899,7 +7281,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/71.png"
     },
     "PL:560664": {
       "id": "PL:560664",
@@ -6932,7 +7316,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/322.png",
+      "away_crest": "https://crests.football-data.org/351.png"
     },
     "PL:560665": {
       "id": "PL:560665",
@@ -6965,7 +7351,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/354.png"
     },
     "PL:560669": {
       "id": "PL:560669",
@@ -6998,7 +7386,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/341.png"
     },
     "PL:560666": {
       "id": "PL:560666",
@@ -7031,7 +7421,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_crest": "https://crests.football-data.org/62.png"
     },
     "PL:560667": {
       "id": "PL:560667",
@@ -7064,7 +7456,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/402.png",
+      "away_crest": "https://crests.football-data.org/57.png"
     },
     "PL:560670": {
       "id": "PL:560670",
@@ -7097,7 +7491,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/67.png",
+      "away_crest": "https://crests.football-data.org/66.png"
     },
     "PL:560671": {
       "id": "PL:560671",
@@ -7130,7 +7526,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/397.png"
     },
     "PL:560662": {
       "id": "PL:560662",
@@ -7163,7 +7561,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/63.png"
     },
     "PL:560676": {
       "id": "PL:560676",
@@ -7196,7 +7596,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/61.png",
+      "away_crest": "https://crests.football-data.org/64.png"
     },
     "PL:560673": {
       "id": "PL:560673",
@@ -7229,7 +7631,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/66.png",
+      "away_crest": "https://crests.football-data.org/1076.png"
     },
     "PL:560674": {
       "id": "PL:560674",
@@ -7262,7 +7666,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_crest": "https://crests.football-data.org/349.png"
     },
     "PL:560678": {
       "id": "PL:560678",
@@ -7295,7 +7701,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/bournemouth.png",
+      "away_crest": "https://crests.football-data.org/322.png"
     },
     "PL:560679": {
       "id": "PL:560679",
@@ -7328,7 +7736,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_crest": "https://crests.football-data.org/354.png"
     },
     "PL:560680": {
       "id": "PL:560680",
@@ -7361,7 +7771,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/351.png",
+      "away_crest": "https://crests.football-data.org/397.png"
     },
     "PL:560677": {
       "id": "PL:560677",
@@ -7394,7 +7806,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/402.png",
+      "away_crest": "https://crests.football-data.org/65.png"
     },
     "PL:560675": {
       "id": "PL:560675",
@@ -7427,7 +7841,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/67.png",
+      "away_crest": "https://crests.football-data.org/71.png"
     },
     "PL:560681": {
       "id": "PL:560681",
@@ -7460,7 +7876,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/62.png",
+      "away_crest": "https://crests.football-data.org/63.png"
     },
     "PL:560672": {
       "id": "PL:560672",
@@ -7493,7 +7911,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/73.png",
+      "away_crest": "https://crests.football-data.org/57.png"
     },
     "PL:560686": {
       "id": "PL:560686",
@@ -7526,7 +7946,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/349.png",
+      "away_crest": "https://crests.football-data.org/67.png"
     },
     "PL:560690": {
       "id": "PL:560690",
@@ -7559,7 +7981,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/64.png",
+      "away_crest": "https://crests.football-data.org/341.png"
     },
     "PL:560691": {
       "id": "PL:560691",
@@ -7592,7 +8016,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/63.png",
+      "away_crest": "https://crests.football-data.org/402.png"
     },
     "PL:560689": {
       "id": "PL:560689",
@@ -7625,7 +8051,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/65.png",
+      "away_crest": "https://crests.football-data.org/61.png"
     },
     "PL:560682": {
       "id": "PL:560682",
@@ -7658,7 +8086,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/71.png",
+      "away_crest": "https://crests.football-data.org/351.png"
     },
     "PL:560685": {
       "id": "PL:560685",
@@ -7691,7 +8121,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/397.png",
+      "away_crest": "https://crests.football-data.org/62.png"
     },
     "PL:560688": {
       "id": "PL:560688",
@@ -7724,7 +8156,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/57.png",
+      "away_crest": "https://crests.football-data.org/bournemouth.png"
     },
     "PL:560687": {
       "id": "PL:560687",
@@ -7757,7 +8191,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1076.png",
+      "away_crest": "https://crests.football-data.org/58.png"
     },
     "PL:560683": {
       "id": "PL:560683",
@@ -7790,7 +8226,9 @@
       "samples": 120,
       "model": "Form + Heimvorteil",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/354.png",
+      "away_crest": "https://crests.football-data.org/66.png"
     },
     "PD:564763": {
       "id": "PD:564763",
@@ -7823,7 +8261,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/80.png",
+      "away_crest": "https://crests.football-data.org/82.png"
     },
     "PD:564855": {
       "id": "PD:564855",
@@ -7856,7 +8296,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/86.png"
     },
     "PD:564857": {
       "id": "PD:564857",
@@ -7889,7 +8331,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/78.png"
     },
     "PD:564770": {
       "id": "PD:564770",
@@ -7922,7 +8366,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/263.png",
+      "away_crest": "https://crests.football-data.org/80.png"
     },
     "PD:564772": {
       "id": "PD:564772",
@@ -7955,7 +8401,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5335.png",
+      "away_crest": "https://crests.football-data.org/560.png"
     },
     "PD:564777": {
       "id": "PD:564777",
@@ -7988,7 +8436,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/88.png"
     },
     "PD:564776": {
       "id": "PD:564776",
@@ -8021,7 +8471,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/92.png"
     },
     "PD:564773": {
       "id": "PD:564773",
@@ -8054,7 +8506,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/81.png",
+      "away_crest": "https://crests.football-data.org/558.png"
     },
     "PD:564768": {
       "id": "PD:564768",
@@ -8087,7 +8541,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/79.png",
+      "away_crest": "https://crests.football-data.org/285.png"
     },
     "PD:564775": {
       "id": "PD:564775",
@@ -8120,7 +8576,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/77.png",
+      "away_crest": "https://crests.football-data.org/86.png"
     },
     "PD:564774": {
       "id": "PD:564774",
@@ -8153,7 +8611,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/82.png",
+      "away_crest": "https://crests.football-data.org/95.png"
     },
     "PD:564771": {
       "id": "PD:564771",
@@ -8186,7 +8646,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/90.png"
     },
     "PD:564769": {
       "id": "PD:564769",
@@ -8219,7 +8681,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/559.png",
+      "away_crest": "https://crests.football-data.org/84.png"
     },
     "PD:564698": {
       "id": "PD:564698",
@@ -8252,7 +8716,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/87.png",
+      "away_crest": "https://crests.football-data.org/77.png"
     },
     "PD:564783": {
       "id": "PD:564783",
@@ -8285,7 +8751,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/285.png",
+      "away_crest": "https://crests.football-data.org/559.png"
     },
     "PD:564782": {
       "id": "PD:564782",
@@ -8318,7 +8786,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/88.png",
+      "away_crest": "https://crests.football-data.org/263.png"
     },
     "PD:564784": {
       "id": "PD:564784",
@@ -8351,7 +8821,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/94.png",
+      "away_crest": "https://crests.football-data.org/87.png"
     },
     "PD:564779": {
       "id": "PD:564779",
@@ -8384,7 +8856,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/84.png",
+      "away_crest": "https://crests.football-data.org/81.png"
     },
     "PD:564785": {
       "id": "PD:564785",
@@ -8417,7 +8891,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/90.png",
+      "away_crest": "https://crests.football-data.org/5335.png"
     },
     "PD:564787": {
       "id": "PD:564787",
@@ -8450,7 +8926,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/78.png",
+      "away_crest": "https://crests.football-data.org/95.png"
     },
     "PD:564781": {
       "id": "PD:564781",
@@ -8483,7 +8961,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/560.png",
+      "away_crest": "https://crests.football-data.org/77.png"
     },
     "PD:564786": {
       "id": "PD:564786",
@@ -8516,7 +8996,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/92.png",
+      "away_crest": "https://crests.football-data.org/82.png"
     },
     "PD:564780": {
       "id": "PD:564780",
@@ -8549,7 +9031,9 @@
       "samples": 138,
       "model": "Ensemble",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/86.png",
+      "away_crest": "https://crests.football-data.org/79.png"
     },
     "SA:558516": {
       "id": "SA:558516",
@@ -8582,7 +9066,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/102.png"
     },
     "SA:558510": {
       "id": "SA:558510",
@@ -8615,7 +9101,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/98.png"
     },
     "SA:558502": {
       "id": "SA:558502",
@@ -8648,7 +9136,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/103.png",
+      "away_crest": "https://crests.football-data.org/100.png"
     },
     "SA:558507": {
       "id": "SA:558507",
@@ -8681,7 +9171,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5911.png",
+      "away_crest": "https://crests.football-data.org/7397.png"
     },
     "SA:558501": {
       "id": "SA:558501",
@@ -8714,7 +9206,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/470.png",
+      "away_crest": "https://crests.football-data.org/108.png"
     },
     "SA:558508": {
       "id": "SA:558508",
@@ -8747,7 +9241,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/5890.png"
     },
     "SA:558499": {
       "id": "SA:558499",
@@ -8780,7 +9276,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/107.png",
+      "away_crest": "https://crests.football-data.org/586.png"
     },
     "SA:558504": {
       "id": "SA:558504",
@@ -8813,7 +9311,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/110.png",
+      "away_crest": "https://crests.football-data.org/102.png"
     },
     "SA:558500": {
       "id": "SA:558500",
@@ -8846,7 +9346,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/109.png",
+      "away_crest": "https://crests.football-data.org/115.png"
     },
     "SA:558505": {
       "id": "SA:558505",
@@ -8879,7 +9381,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/98.png",
+      "away_crest": "https://crests.football-data.org/112.png"
     },
     "SA:558506": {
       "id": "SA:558506",
@@ -8912,7 +9416,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/454.png",
+      "away_crest": "https://crests.football-data.org/471.png"
     },
     "SA:558503": {
       "id": "SA:558503",
@@ -8945,7 +9451,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/99.png",
+      "away_crest": "https://crests.football-data.org/104.png"
     },
     "SA:558491": {
       "id": "SA:558491",
@@ -8978,7 +9486,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/115.png",
+      "away_crest": "https://crests.football-data.org/470.png"
     },
     "SA:558494": {
       "id": "SA:558494",
@@ -9011,7 +9521,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/104.png",
+      "away_crest": "https://crests.football-data.org/454.png"
     },
     "SA:558492": {
       "id": "SA:558492",
@@ -9044,7 +9556,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/5890.png",
+      "away_crest": "https://crests.football-data.org/471.png"
     },
     "SA:558490": {
       "id": "SA:558490",
@@ -9077,7 +9591,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/7397.png",
+      "away_crest": "https://crests.football-data.org/103.png"
     },
     "SA:558498": {
       "id": "SA:558498",
@@ -9110,7 +9626,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/110.png",
+      "away_crest": "https://crests.football-data.org/100.png"
     },
     "SA:558495": {
       "id": "SA:558495",
@@ -9143,7 +9661,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/108.png",
+      "away_crest": "https://crests.football-data.org/586.png"
     },
     "SA:558493": {
       "id": "SA:558493",
@@ -9176,7 +9696,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/112.png",
+      "away_crest": "https://crests.football-data.org/99.png"
     },
     "SA:558489": {
       "id": "SA:558489",
@@ -9209,7 +9731,9 @@
       "samples": 128,
       "model": "Elo + Tore",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/113.png",
+      "away_crest": "https://crests.football-data.org/98.png"
     },
     "FL1:559609": {
       "id": "FL1:559609",
@@ -9242,7 +9766,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/511.png",
+      "away_crest": "https://crests.football-data.org/524.png"
     },
     "FL1:559606": {
       "id": "FL1:559606",
@@ -9275,7 +9801,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/521.png",
+      "away_crest": "https://crests.football-data.org/519.png"
     },
     "FL1:559604": {
       "id": "FL1:559604",
@@ -9308,7 +9836,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/548.png",
+      "away_crest": "https://crests.football-data.org/532.png"
     },
     "FL1:559605": {
       "id": "FL1:559605",
@@ -9341,7 +9871,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/546.png",
+      "away_crest": "https://crests.football-data.org/533.png"
     },
     "FL1:559610": {
       "id": "FL1:559610",
@@ -9374,7 +9906,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/576.png",
+      "away_crest": "https://crests.football-data.org/525.png"
     },
     "FL1:559611": {
       "id": "FL1:559611",
@@ -9407,7 +9941,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/1045.png",
+      "away_crest": "https://crests.football-data.org/535.png"
     },
     "FL1:559603": {
       "id": "FL1:559603",
@@ -9440,7 +9976,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/531.png",
+      "away_crest": "https://crests.football-data.org/523.png"
     },
     "FL1:559608": {
       "id": "FL1:559608",
@@ -9473,7 +10011,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/529.png",
+      "away_crest": "https://crests.football-data.org/512.png"
     },
     "FL1:559607": {
       "id": "FL1:559607",
@@ -9506,7 +10046,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/516.png",
+      "away_crest": "https://crests.football-data.org/522.png"
     },
     "FL1:559602": {
       "id": "FL1:559602",
@@ -9539,7 +10081,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/519.png",
+      "away_crest": "https://crests.football-data.org/511.png"
     },
     "FL1:559596": {
       "id": "FL1:559596",
@@ -9572,7 +10116,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/524.png",
+      "away_crest": "https://crests.football-data.org/1045.png"
     },
     "FL1:559595": {
       "id": "FL1:559595",
@@ -9605,7 +10151,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/522.png",
+      "away_crest": "https://crests.football-data.org/546.png"
     },
     "FL1:559597": {
       "id": "FL1:559597",
@@ -9638,7 +10186,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/532.png",
+      "away_crest": "https://crests.football-data.org/576.png"
     },
     "FL1:559598": {
       "id": "FL1:559598",
@@ -9671,7 +10221,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/512.png",
+      "away_crest": "https://crests.football-data.org/531.png"
     },
     "FL1:559599": {
       "id": "FL1:559599",
@@ -9704,7 +10256,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/533.png",
+      "away_crest": "https://crests.football-data.org/535.png"
     },
     "FL1:559601": {
       "id": "FL1:559601",
@@ -9737,7 +10291,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/525.png",
+      "away_crest": "https://crests.football-data.org/521.png"
     },
     "FL1:559600": {
       "id": "FL1:559600",
@@ -9770,7 +10326,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/529.png",
+      "away_crest": "https://crests.football-data.org/548.png"
     },
     "FL1:559594": {
       "id": "FL1:559594",
@@ -9803,7 +10361,9 @@
       "samples": 108,
       "model": "Poisson bisher",
       "source": "football-data.org",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": "https://crests.football-data.org/523.png",
+      "away_crest": "https://crests.football-data.org/516.png"
     },
     "CL:575413": {
       "id": "CL:575413",
@@ -10430,7 +10990,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-11-30:Besiktas:Galatasaray": {
       "id": "TUR_1_super-lig:2026-11-30:Besiktas:Galatasaray",
@@ -10463,7 +11025,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-04:Galatasaray:Çaykur Rizespor": {
       "id": "TUR_1_super-lig:2026-12-04:Galatasaray:Çaykur Rizespor",
@@ -10496,7 +11060,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-05:Konyaspor:Gaziantep": {
       "id": "TUR_1_super-lig:2026-12-05:Konyaspor:Gaziantep",
@@ -10529,7 +11095,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-05:Amedspor:Alanyaspor": {
       "id": "TUR_1_super-lig:2026-12-05:Amedspor:Alanyaspor",
@@ -10562,7 +11130,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-05:Istanbul Basaksehir:Fenerbahçe": {
       "id": "TUR_1_super-lig:2026-12-05:Istanbul Basaksehir:Fenerbahçe",
@@ -10595,7 +11165,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-06:Erzurumspor:Kocaelispor": {
       "id": "TUR_1_super-lig:2026-12-06:Erzurumspor:Kocaelispor",
@@ -10628,7 +11200,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-06:Besiktas:Samsunspor": {
       "id": "TUR_1_super-lig:2026-12-06:Besiktas:Samsunspor",
@@ -10661,7 +11235,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-06:Gençlerbirligi:Eyüpspor": {
       "id": "TUR_1_super-lig:2026-12-06:Gençlerbirligi:Eyüpspor",
@@ -10694,7 +11270,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-06:Trabzonspor:Çorum": {
       "id": "TUR_1_super-lig:2026-12-06:Trabzonspor:Çorum",
@@ -10727,7 +11305,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-07:Kasimpasa:Göztepe": {
       "id": "TUR_1_super-lig:2026-12-07:Kasimpasa:Göztepe",
@@ -10760,7 +11340,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-11:Çorum:Amedspor": {
       "id": "TUR_1_super-lig:2026-12-11:Çorum:Amedspor",
@@ -10793,7 +11375,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-12:Erzurumspor:Kasimpasa": {
       "id": "TUR_1_super-lig:2026-12-12:Erzurumspor:Kasimpasa",
@@ -10826,7 +11410,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-12:Alanyaspor:Samsunspor": {
       "id": "TUR_1_super-lig:2026-12-12:Alanyaspor:Samsunspor",
@@ -10859,7 +11445,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-12:Eyüpspor:Galatasaray": {
       "id": "TUR_1_super-lig:2026-12-12:Eyüpspor:Galatasaray",
@@ -10892,7 +11480,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-13:Kocaelispor:Gençlerbirligi": {
       "id": "TUR_1_super-lig:2026-12-13:Kocaelispor:Gençlerbirligi",
@@ -10925,7 +11515,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-13:Göztepe:Konyaspor": {
       "id": "TUR_1_super-lig:2026-12-13:Göztepe:Konyaspor",
@@ -10958,7 +11550,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-13:Çaykur Rizespor:Istanbul Basaksehir": {
       "id": "TUR_1_super-lig:2026-12-13:Çaykur Rizespor:Istanbul Basaksehir",
@@ -10991,7 +11585,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "TUR_1_super-lig:2026-12-13:Fenerbahçe:Trabzonspor": {
       "id": "TUR_1_super-lig:2026-12-13:Fenerbahçe:Trabzonspor",
@@ -11024,7 +11620,9 @@
       "samples": 115,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-01:Holstein Kiel:FC Cologne": {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Holstein Kiel:FC Cologne",
@@ -11057,7 +11655,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-01:VfB Stuttgart:Dynamo Dresden": {
       "id": "GER_CUP_dfb-pokal:2026-12-01:VfB Stuttgart:Dynamo Dresden",
@@ -11090,7 +11690,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-01:Bayern Munich:Hertha Berlin": {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Bayern Munich:Hertha Berlin",
@@ -11123,7 +11725,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-01:Borussia Mönchengladbach:SV Darmstadt 98": {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Borussia Mönchengladbach:SV Darmstadt 98",
@@ -11156,7 +11760,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-02:Bayer Leverkusen:RB Leipzig": {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Bayer Leverkusen:RB Leipzig",
@@ -11189,7 +11795,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-02:Kaiserslautern:SC Freiburg": {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Kaiserslautern:SC Freiburg",
@@ -11222,7 +11830,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-02:Eintracht Frankfurt:Borussia Dortmund": {
       "id": "GER_CUP_dfb-pokal:2026-12-02:Eintracht Frankfurt:Borussia Dortmund",
@@ -11255,7 +11865,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "GER_CUP_dfb-pokal:2026-12-02:VfL Bochum:FC Augsburg": {
       "id": "GER_CUP_dfb-pokal:2026-12-02:VfL Bochum:FC Augsburg",
@@ -11288,7 +11900,9 @@
       "samples": 51,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:AZ Alkmaar:Sturm Graz": {
       "id": "UEFA_1_europa-league:2026-12-10:AZ Alkmaar:Sturm Graz",
@@ -11321,7 +11935,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Anderlecht:Hoffenheim": {
       "id": "UEFA_1_europa-league:2026-12-10:Anderlecht:Hoffenheim",
@@ -11354,7 +11970,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Ararat-Armenia:N.E.C.": {
       "id": "UEFA_1_europa-league:2026-12-10:Ararat-Armenia:N.E.C.",
@@ -11387,7 +12005,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Celje:Olympiacos": {
       "id": "UEFA_1_europa-league:2026-12-10:Celje:Olympiacos",
@@ -11420,7 +12040,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:H. Beer-Sheva:Juventus": {
       "id": "UEFA_1_europa-league:2026-12-10:H. Beer-Sheva:Juventus",
@@ -11453,7 +12075,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Jagiellonia:Crystal Palace": {
       "id": "UEFA_1_europa-league:2026-12-10:Jagiellonia:Crystal Palace",
@@ -11486,7 +12110,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Marseille:Celta": {
       "id": "UEFA_1_europa-league:2026-12-10:Marseille:Celta",
@@ -11519,7 +12145,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Omonia:Celtic": {
       "id": "UEFA_1_europa-league:2026-12-10:Omonia:Celtic",
@@ -11552,7 +12180,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Rennes:GNK Dinamo": {
       "id": "UEFA_1_europa-league:2026-12-10:Rennes:GNK Dinamo",
@@ -11585,7 +12215,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Benfica:OFI Crete": {
       "id": "UEFA_1_europa-league:2026-12-10:Benfica:OFI Crete",
@@ -11618,7 +12250,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Bournemouth:Viktoria Plzen": {
       "id": "UEFA_1_europa-league:2026-12-10:Bournemouth:Viktoria Plzen",
@@ -11651,7 +12285,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Lech Poznan:Ferencváros": {
       "id": "UEFA_1_europa-league:2026-12-10:Lech Poznan:Ferencváros",
@@ -11684,7 +12320,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Leverkusen:Besiktas": {
       "id": "UEFA_1_europa-league:2026-12-10:Leverkusen:Besiktas",
@@ -11717,7 +12355,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Levski Sofia:Lillestrøm": {
       "id": "UEFA_1_europa-league:2026-12-10:Levski Sofia:Lillestrøm",
@@ -11750,7 +12390,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Lyon:Union SG": {
       "id": "UEFA_1_europa-league:2026-12-10:Lyon:Union SG",
@@ -11783,7 +12425,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Milan:Sunderland": {
       "id": "UEFA_1_europa-league:2026-12-10:Milan:Sunderland",
@@ -11816,7 +12460,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Real Sociedad:Torreense": {
       "id": "UEFA_1_europa-league:2026-12-10:Real Sociedad:Torreense",
@@ -11849,7 +12495,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_europa-league:2026-12-10:Salzburg:Sparta Praha": {
       "id": "UEFA_1_europa-league:2026-12-10:Salzburg:Sparta Praha",
@@ -11882,7 +12530,9 @@
       "samples": 90,
       "model": "Form + Heimvorteil",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Kairat Almaty:U. Craiova": {
       "id": "UEFA_1_conference-league:2026-12-10:Kairat Almaty:U. Craiova",
@@ -11915,7 +12565,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Brann:Braga": {
       "id": "UEFA_1_conference-league:2026-12-10:Brann:Braga",
@@ -11948,7 +12600,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Copenhagen:Lugano": {
       "id": "UEFA_1_conference-league:2026-12-10:Copenhagen:Lugano",
@@ -11981,7 +12635,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Freiburg:Panathinaikos": {
       "id": "UEFA_1_conference-league:2026-12-10:Freiburg:Panathinaikos",
@@ -12014,7 +12670,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Getafe:Inter Escaldes": {
       "id": "UEFA_1_conference-league:2026-12-10:Getafe:Inter Escaldes",
@@ -12047,7 +12705,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Iberia Tbilisi:Crvena Zvezda": {
       "id": "UEFA_1_conference-league:2026-12-10:Iberia Tbilisi:Crvena Zvezda",
@@ -12080,7 +12740,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:KuPS Kuopio:CSKA Sofia": {
       "id": "UEFA_1_conference-league:2026-12-10:KuPS Kuopio:CSKA Sofia",
@@ -12113,7 +12775,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:L. Red Imps:Midtjylland": {
       "id": "UEFA_1_conference-league:2026-12-10:L. Red Imps:Midtjylland",
@@ -12146,7 +12810,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Riga:Atalanta": {
       "id": "UEFA_1_conference-league:2026-12-10:Riga:Atalanta",
@@ -12179,7 +12845,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Trabzonspor:Jablonec": {
       "id": "UEFA_1_conference-league:2026-12-10:Trabzonspor:Jablonec",
@@ -12212,7 +12880,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Aarhus:Twente": {
       "id": "UEFA_1_conference-league:2026-12-10:Aarhus:Twente",
@@ -12245,7 +12915,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Brighton:Monaco": {
       "id": "UEFA_1_conference-league:2026-12-10:Brighton:Monaco",
@@ -12278,7 +12950,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Egnatia:Kauno Žalgiris": {
       "id": "UEFA_1_conference-league:2026-12-10:Egnatia:Kauno Žalgiris",
@@ -12311,7 +12985,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Hajduk Split:Nordsjælland": {
       "id": "UEFA_1_conference-league:2026-12-10:Hajduk Split:Nordsjælland",
@@ -12344,7 +13020,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Hearts:Borac": {
       "id": "UEFA_1_conference-league:2026-12-10:Hearts:Borac",
@@ -12377,7 +13055,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Mjällby:Pafos": {
       "id": "UEFA_1_conference-league:2026-12-10:Mjällby:Pafos",
@@ -12410,7 +13090,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Sint-Truidense:Ajax": {
       "id": "UEFA_1_conference-league:2026-12-10:Sint-Truidense:Ajax",
@@ -12443,7 +13125,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     },
     "UEFA_1_conference-league:2026-12-10:Thun:Gent": {
       "id": "UEFA_1_conference-league:2026-12-10:Thun:Gent",
@@ -12476,7 +13160,9 @@
       "samples": 72,
       "model": "Ensemble",
       "source": "open-matchday",
-      "generated": "2026-11-30T14:47:21.456461+00:00"
+      "generated": "2026-11-30T15:48:06.688828+00:00",
+      "home_crest": null,
+      "away_crest": null
     }
   },
   "backtest": {
