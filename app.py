@@ -3,9 +3,9 @@ from pathlib import Path
 import streamlit as st
 from datetime import datetime
 from zoneinfo import ZoneInfo
-st.set_page_config(page_title='Fußball-KI V3',page_icon='⚽',layout='wide')
-st.title('⚽ Fußball-KI V3')
-st.caption('Statistische Ergebnisprognosen • fünf europäische Top-Ligen')
+st.set_page_config(page_title='Fußball-KI V4',page_icon='⚽',layout='wide')
+st.title('⚽ Fußball-KI V4')
+st.caption('Statistische Ergebnisprognosen • fünf europäische Top-Ligen • Daten: football-data.org')
 p=Path(__file__).with_name('predictions.json')
 if not p.exists():
  st.info('Noch keine Daten. Starte in GitHub Actions den Workflow „Prognosen aktualisieren“.'); st.stop()
