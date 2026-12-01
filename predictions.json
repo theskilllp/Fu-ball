@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:05:40.856038+00:00",
+  "updated": "2026-12-01T06:37:22.941784+00:00",
   "games": [
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Holstein Kiel:FC Cologne",
@@ -38,7 +38,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -79,7 +79,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -161,7 +161,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -202,7 +202,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -284,7 +284,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -325,7 +325,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -735,7 +735,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -776,7 +776,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -830,35 +830,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 9.44
-        },
-        {
-          "score": "2:1",
-          "p": 7.44
+          "p": 10.68
         },
         {
           "score": "1:0",
-          "p": 7.07
+          "p": 9.89
         },
         {
-          "score": "1:2",
-          "p": 6.86
+          "score": "2:1",
+          "p": 9.87
         },
         {
-          "score": "0:1",
-          "p": 6.49
+          "score": "2:0",
+          "p": 9.14
+        },
+        {
+          "score": "3:1",
+          "p": 6.08
         }
       ],
       "outcome": [
-        0.41669818307378115,
-        0.2272277861998531,
-        0.356074030726366
+        0.5536124455744795,
+        0.22692343510568758,
+        0.2194641193198328
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 13,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1035,35 +1035,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.43
+          "p": 12.48
         },
         {
           "score": "1:0",
-          "p": 8.3
-        },
-        {
-          "score": "0:1",
-          "p": 8.13
+          "p": 11.59
         },
         {
           "score": "2:1",
-          "p": 7.29
+          "p": 9.04
         },
         {
-          "score": "0:0",
-          "p": 7.28
+          "score": "0:1",
+          "p": 8.61
+        },
+        {
+          "score": "2:0",
+          "p": 8.4
         }
       ],
       "outcome": [
-        0.38446727169989786,
-        0.2445524669122657,
-        0.3709802613878364
+        0.4562942886760026,
+        0.262810974072902,
+        0.2808947372510953
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 53,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1199,35 +1199,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 8.28
+          "p": 10.6
         },
         {
           "score": "3:0",
-          "p": 7.5
+          "p": 10.55
         },
         {
           "score": "2:1",
-          "p": 7.48
+          "p": 7.99
         },
         {
           "score": "3:1",
-          "p": 6.76
+          "p": 7.95
         },
         {
-          "score": "1:0",
-          "p": 6.56
+          "score": "4:0",
+          "p": 7.87
         }
       ],
       "outcome": [
-        0.7146447478367445,
-        0.15375800593179445,
-        0.13159724623146085
+        0.8197085492474399,
+        0.11609741042173223,
+        0.06419404033082748
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1731,36 +1731,36 @@
       "away": "Fenerbahçe",
       "scores": [
         {
-          "score": "1:1",
-          "p": 6.64
-        },
-        {
-          "score": "2:1",
-          "p": 6.23
-        },
-        {
           "score": "1:2",
-          "p": 6.23
+          "p": 8.73
+        },
+        {
+          "score": "1:1",
+          "p": 7.81
         },
         {
           "score": "2:2",
-          "p": 5.98
+          "p": 6.85
         },
         {
-          "score": "3:1",
-          "p": 4.38
+          "score": "1:3",
+          "p": 6.51
+        },
+        {
+          "score": "2:1",
+          "p": 6.12
         }
       ],
       "outcome": [
-        0.40311488868273226,
-        0.19411913710431916,
-        0.4027659742129485
+        0.2689244781268467,
+        0.20230142035252122,
+        0.5287741015206315
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2224,35 +2224,35 @@
       "scores": [
         {
           "score": "0:1",
-          "p": 11.91
+          "p": 14.85
         },
         {
           "score": "1:1",
-          "p": 11.01
+          "p": 13.02
         },
         {
           "score": "0:0",
-          "p": 10.08
-        },
-        {
-          "score": "0:2",
-          "p": 8.84
+          "p": 11.72
         },
         {
           "score": "1:0",
-          "p": 8.43
+          "p": 10.28
+        },
+        {
+          "score": "0:2",
+          "p": 9.4
         }
       ],
       "outcome": [
-        0.26567432486324366,
-        0.26086074597500675,
-        0.47346492916174965
+        0.2574287180087557,
+        0.28840338943408333,
+        0.45416789255716083
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2470,35 +2470,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 8.32
+          "p": 10.17
         },
         {
           "score": "3:0",
-          "p": 8.16
+          "p": 9.69
         },
         {
           "score": "2:1",
-          "p": 6.93
+          "p": 8.49
         },
         {
           "score": "3:1",
-          "p": 6.76
+          "p": 8.09
         },
         {
-          "score": "4:0",
-          "p": 6.44
+          "score": "1:0",
+          "p": 7.11
         }
       ],
       "outcome": [
-        0.7684497430649265,
-        0.13172561080023817,
-        0.09982464613483527
+        0.7886204391356121,
+        0.13060393218796718,
+        0.08077562867642105
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2511,35 +2511,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 10.56
+          "p": 12.53
         },
         {
           "score": "3:0",
-          "p": 9.53
-        },
-        {
-          "score": "1:0",
-          "p": 8.44
-        },
-        {
-          "score": "2:1",
-          "p": 7.32
+          "p": 12.19
         },
         {
           "score": "4:0",
-          "p": 6.92
+          "p": 8.9
+        },
+        {
+          "score": "1:0",
+          "p": 8.58
+        },
+        {
+          "score": "2:1",
+          "p": 7.61
         }
       ],
       "outcome": [
-        0.7656709097452623,
-        0.14321025324207354,
-        0.09111883701266442
+        0.8398370294883531,
+        0.10970080426295789,
+        0.050462166248689454
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 35,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2797,36 +2797,36 @@
       "away": "Çorum",
       "scores": [
         {
-          "score": "2:0",
-          "p": 7.83
-        },
-        {
           "score": "2:1",
-          "p": 7.64
+          "p": 8.81
         },
         {
-          "score": "3:0",
-          "p": 6.81
-        },
-        {
-          "score": "1:1",
-          "p": 6.64
+          "score": "2:0",
+          "p": 8.59
         },
         {
           "score": "3:1",
-          "p": 6.62
+          "p": 8.17
+        },
+        {
+          "score": "3:0",
+          "p": 7.97
+        },
+        {
+          "score": "1:1",
+          "p": 6.34
         }
       ],
       "outcome": [
-        0.6770582209592787,
-        0.1656943014735432,
-        0.15724747756717922
+        0.7395057133200404,
+        0.1479655569306447,
+        0.11252872974931483
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 13,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -3044,35 +3044,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 8.65
+          "p": 11.29
         },
         {
           "score": "1:2",
-          "p": 7.25
-        },
-        {
-          "score": "2:1",
-          "p": 6.75
+          "p": 8.88
         },
         {
           "score": "0:1",
-          "p": 5.99
+          "p": 8.1
         },
         {
-          "score": "2:2",
-          "p": 5.8
+          "score": "2:1",
+          "p": 7.86
+        },
+        {
+          "score": "1:0",
+          "p": 7.18
         }
       ],
       "outcome": [
-        0.36434787039754635,
-        0.21675966513809136,
-        0.4188924644643625
+        0.33865974267415494,
+        0.24353660607229285,
+        0.41780365125355234
       ],
       "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -3974,7 +3974,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4015,7 +4015,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4056,7 +4056,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4097,7 +4097,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4138,7 +4138,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4179,7 +4179,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4220,7 +4220,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4261,7 +4261,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4302,7 +4302,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4343,7 +4343,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4384,7 +4384,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4425,7 +4425,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4466,7 +4466,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4507,7 +4507,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4548,7 +4548,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4589,7 +4589,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4630,7 +4630,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4671,7 +4671,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4712,7 +4712,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4753,7 +4753,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4794,7 +4794,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4835,7 +4835,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4876,7 +4876,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4917,7 +4917,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4958,7 +4958,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4999,7 +4999,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5040,7 +5040,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5081,7 +5081,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5122,7 +5122,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5163,7 +5163,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5204,7 +5204,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5245,7 +5245,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5286,7 +5286,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5327,7 +5327,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5368,7 +5368,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5409,7 +5409,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5422,35 +5422,35 @@
       "scores": [
         {
           "score": "1:2",
-          "p": 7.67
+          "p": 9.64
         },
         {
           "score": "1:1",
-          "p": 7.57
+          "p": 8.85
         },
         {
           "score": "0:2",
-          "p": 6.32
+          "p": 7.78
         },
         {
           "score": "0:1",
-          "p": 5.9
+          "p": 7.14
         },
         {
           "score": "1:3",
-          "p": 5.83
+          "p": 7.0
         }
       ],
       "outcome": [
-        0.25738203214136574,
-        0.1953296603635853,
-        0.5472883074950494
+        0.2100874370995483,
+        0.20232073313322424,
+        0.5875918297672272
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5627,35 +5627,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.27
+          "p": 12.37
         },
         {
           "score": "0:1",
-          "p": 9.31
+          "p": 11.89
         },
         {
           "score": "1:2",
-          "p": 7.92
+          "p": 9.18
         },
         {
           "score": "0:2",
-          "p": 7.56
+          "p": 8.82
         },
         {
-          "score": "0:0",
-          "p": 7.35
+          "score": "1:0",
+          "p": 8.33
         }
       ],
       "outcome": [
-        0.2962401281970819,
-        0.24033017649518018,
-        0.463429695307738
+        0.26528384454959764,
+        0.26051372470161144,
+        0.47420243074879065
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5750,35 +5750,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 9.64
-        },
-        {
-          "score": "2:1",
-          "p": 7.63
-        },
-        {
-          "score": "1:0",
-          "p": 7.55
+          "p": 11.79
         },
         {
           "score": "1:2",
-          "p": 6.71
+          "p": 8.68
         },
         {
           "score": "0:1",
-          "p": 6.6
+          "p": 8.68
+        },
+        {
+          "score": "2:1",
+          "p": 8.01
+        },
+        {
+          "score": "1:0",
+          "p": 8.01
         }
       ],
       "outcome": [
-        0.43130890210746986,
-        0.23027270669091818,
-        0.33841839120161177
+        0.34900551599252794,
+        0.25075550965845633,
+        0.40023897434901556
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 53,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6201,35 +6201,35 @@
       "scores": [
         {
           "score": "0:3",
-          "p": 8.21
-        },
-        {
-          "score": "0:2",
-          "p": 8.16
+          "p": 11.7
         },
         {
           "score": "0:4",
-          "p": 6.72
+          "p": 11.67
         },
         {
-          "score": "1:2",
-          "p": 6.61
+          "score": "0:5",
+          "p": 9.31
         },
         {
-          "score": "1:3",
-          "p": 6.56
+          "score": "0:2",
+          "p": 8.79
+        },
+        {
+          "score": "0:6",
+          "p": 6.19
         }
       ],
       "outcome": [
-        0.09334910864211618,
-        0.12469345143609568,
-        0.7819574399217883
+        0.0171663073385944,
+        0.04847206534834572,
+        0.9343616273130594
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6651,36 +6651,36 @@
       "away": "Gençlerbirligi",
       "scores": [
         {
-          "score": "2:0",
-          "p": 10.67
+          "score": "1:0",
+          "p": 14.31
         },
         {
-          "score": "1:0",
-          "p": 10.06
+          "score": "2:0",
+          "p": 14.19
         },
         {
           "score": "3:0",
-          "p": 8.15
-        },
-        {
-          "score": "2:1",
-          "p": 8.14
+          "p": 9.38
         },
         {
           "score": "1:1",
-          "p": 8.03
+          "p": 9.24
+        },
+        {
+          "score": "2:1",
+          "p": 9.16
         }
       ],
       "outcome": [
-        0.6704707845675143,
-        0.1876260903551076,
-        0.1419031250773787
+        0.6901091182820669,
+        0.19867376379911109,
+        0.11121711791882224
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 35,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6939,35 +6939,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.45
+          "p": 11.84
         },
         {
           "score": "1:0",
-          "p": 9.11
+          "p": 11.21
         },
         {
           "score": "2:1",
-          "p": 7.71
+          "p": 9.5
+        },
+        {
+          "score": "2:0",
+          "p": 8.99
         },
         {
           "score": "0:1",
-          "p": 7.69
-        },
-        {
-          "score": "0:0",
-          "p": 7.53
+          "p": 7.38
         }
       ],
       "outcome": [
-        0.43366397545536917,
-        0.2443054287561599,
-        0.32203059578847104
+        0.5010250348667733,
+        0.249004240420196,
+        0.24997072471303033
       ],
       "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6980,35 +6980,35 @@
       "scores": [
         {
           "score": "1:2",
-          "p": 6.81
+          "p": 8.71
         },
         {
           "score": "1:1",
-          "p": 6.68
+          "p": 8.37
         },
         {
           "score": "2:2",
-          "p": 5.85
+          "p": 6.99
         },
         {
           "score": "2:1",
-          "p": 5.61
+          "p": 6.72
         },
         {
           "score": "1:3",
-          "p": 5.2
+          "p": 6.04
         }
       ],
       "outcome": [
-        0.32213005592581195,
-        0.19165212247949412,
-        0.48621782159469473
+        0.30010889789168094,
+        0.2108867149871065,
+        0.48900438712121225
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7266,36 +7266,36 @@
       "away": "Trabzonspor",
       "scores": [
         {
-          "score": "1:1",
-          "p": 7.74
-        },
-        {
           "score": "2:1",
-          "p": 7.48
+          "p": 9.61
         },
         {
-          "score": "1:2",
-          "p": 5.79
+          "score": "1:1",
+          "p": 9.14
         },
         {
           "score": "2:0",
-          "p": 5.75
+          "p": 7.49
         },
         {
-          "score": "2:2",
-          "p": 5.72
+          "score": "1:0",
+          "p": 7.13
+        },
+        {
+          "score": "3:1",
+          "p": 6.73
         }
       ],
       "outcome": [
-        0.5010382649086211,
-        0.20179914865764478,
-        0.2971625864337342
+        0.5622821994538251,
+        0.20879243375975703,
+        0.2289253667864176
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7594,36 +7594,36 @@
       "away": "Besiktas",
       "scores": [
         {
-          "score": "1:2",
-          "p": 7.82
-        },
-        {
           "score": "0:2",
-          "p": 7.4
+          "p": 11.13
         },
         {
-          "score": "1:1",
-          "p": 7.35
+          "score": "0:3",
+          "p": 10.14
+        },
+        {
+          "score": "1:2",
+          "p": 8.68
         },
         {
           "score": "0:1",
-          "p": 6.58
+          "p": 8.14
         },
         {
           "score": "1:3",
-          "p": 6.27
+          "p": 7.91
         }
       ],
       "outcome": [
-        0.20213862692698095,
-        0.18374737566390756,
-        0.6141139974091114
+        0.0807182301121173,
+        0.13629574934949856,
+        0.7829860205383845
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7752,8 +7752,14 @@
     }
   ],
   "warnings": [
-    "Süper Lig: historische Saison 2024 nicht verfügbar",
-    "Süper Lig: historische Saison 2025 nicht verfügbar",
+    "Bundesliga: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "Premier League: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "La Liga: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "Serie A: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "Ligue 1: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "Champions League: ValueError – Datenabruf oder Datenformat fehlgeschlagen",
+    "Süper Lig: Saison 2024: 90 zusätzliche zugeordnete Spiele (football-data.co.uk; möglicherweise unvollständig)",
+    "Süper Lig: Saison 2025: 132 zusätzliche zugeordnete Spiele (football-data.co.uk; möglicherweise unvollständig)",
     "DFB-Pokal: historische Saison 2024 nicht verfügbar",
     "DFB-Pokal: historische Saison 2025 nicht verfügbar",
     "Europa League: historische Saison 2024 nicht verfügbar",
@@ -12992,35 +12998,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 9.44
-        },
-        {
-          "score": "2:1",
-          "p": 7.44
+          "p": 10.68
         },
         {
           "score": "1:0",
-          "p": 7.07
+          "p": 9.89
         },
         {
-          "score": "1:2",
-          "p": 6.86
+          "score": "2:1",
+          "p": 9.87
         },
         {
-          "score": "0:1",
-          "p": 6.49
+          "score": "2:0",
+          "p": 9.14
+        },
+        {
+          "score": "3:1",
+          "p": 6.08
         }
       ],
       "outcome": [
-        0.41669818307378115,
-        0.2272277861998531,
-        0.356074030726366
+        0.5536124455744795,
+        0.22692343510568758,
+        0.2194641193198328
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 13,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13033,35 +13039,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.43
+          "p": 12.48
         },
         {
           "score": "1:0",
-          "p": 8.3
-        },
-        {
-          "score": "0:1",
-          "p": 8.13
+          "p": 11.59
         },
         {
           "score": "2:1",
-          "p": 7.29
+          "p": 9.04
         },
         {
-          "score": "0:0",
-          "p": 7.28
+          "score": "0:1",
+          "p": 8.61
+        },
+        {
+          "score": "2:0",
+          "p": 8.4
         }
       ],
       "outcome": [
-        0.38446727169989786,
-        0.2445524669122657,
-        0.3709802613878364
+        0.4562942886760026,
+        0.262810974072902,
+        0.2808947372510953
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 53,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13074,35 +13080,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 8.28
+          "p": 10.6
         },
         {
           "score": "3:0",
-          "p": 7.5
+          "p": 10.55
         },
         {
           "score": "2:1",
-          "p": 7.48
+          "p": 7.99
         },
         {
           "score": "3:1",
-          "p": 6.76
+          "p": 7.95
         },
         {
-          "score": "1:0",
-          "p": 6.56
+          "score": "4:0",
+          "p": 7.87
         }
       ],
       "outcome": [
-        0.7146447478367445,
-        0.15375800593179445,
-        0.13159724623146085
+        0.8197085492474399,
+        0.11609741042173223,
+        0.06419404033082748
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13114,36 +13120,36 @@
       "away": "Fenerbahçe",
       "scores": [
         {
-          "score": "1:1",
-          "p": 6.64
-        },
-        {
-          "score": "2:1",
-          "p": 6.23
-        },
-        {
           "score": "1:2",
-          "p": 6.23
+          "p": 8.73
+        },
+        {
+          "score": "1:1",
+          "p": 7.81
         },
         {
           "score": "2:2",
-          "p": 5.98
+          "p": 6.85
         },
         {
-          "score": "3:1",
-          "p": 4.38
+          "score": "1:3",
+          "p": 6.51
+        },
+        {
+          "score": "2:1",
+          "p": 6.12
         }
       ],
       "outcome": [
-        0.40311488868273226,
-        0.19411913710431916,
-        0.4027659742129485
+        0.2689244781268467,
+        0.20230142035252122,
+        0.5287741015206315
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13156,35 +13162,35 @@
       "scores": [
         {
           "score": "0:1",
-          "p": 11.91
+          "p": 14.85
         },
         {
           "score": "1:1",
-          "p": 11.01
+          "p": 13.02
         },
         {
           "score": "0:0",
-          "p": 10.08
-        },
-        {
-          "score": "0:2",
-          "p": 8.84
+          "p": 11.72
         },
         {
           "score": "1:0",
-          "p": 8.43
+          "p": 10.28
+        },
+        {
+          "score": "0:2",
+          "p": 9.4
         }
       ],
       "outcome": [
-        0.26567432486324366,
-        0.26086074597500675,
-        0.47346492916174965
+        0.2574287180087557,
+        0.28840338943408333,
+        0.45416789255716083
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13197,35 +13203,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 8.32
+          "p": 10.17
         },
         {
           "score": "3:0",
-          "p": 8.16
+          "p": 9.69
         },
         {
           "score": "2:1",
-          "p": 6.93
+          "p": 8.49
         },
         {
           "score": "3:1",
-          "p": 6.76
+          "p": 8.09
         },
         {
-          "score": "4:0",
-          "p": 6.44
+          "score": "1:0",
+          "p": 7.11
         }
       ],
       "outcome": [
-        0.7684497430649265,
-        0.13172561080023817,
-        0.09982464613483527
+        0.7886204391356121,
+        0.13060393218796718,
+        0.08077562867642105
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13238,35 +13244,35 @@
       "scores": [
         {
           "score": "2:0",
-          "p": 10.56
+          "p": 12.53
         },
         {
           "score": "3:0",
-          "p": 9.53
-        },
-        {
-          "score": "1:0",
-          "p": 8.44
-        },
-        {
-          "score": "2:1",
-          "p": 7.32
+          "p": 12.19
         },
         {
           "score": "4:0",
-          "p": 6.92
+          "p": 8.9
+        },
+        {
+          "score": "1:0",
+          "p": 8.58
+        },
+        {
+          "score": "2:1",
+          "p": 7.61
         }
       ],
       "outcome": [
-        0.7656709097452623,
-        0.14321025324207354,
-        0.09111883701266442
+        0.8398370294883531,
+        0.10970080426295789,
+        0.050462166248689454
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 35,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13278,36 +13284,36 @@
       "away": "Çorum",
       "scores": [
         {
-          "score": "2:0",
-          "p": 7.83
-        },
-        {
           "score": "2:1",
-          "p": 7.64
+          "p": 8.81
         },
         {
-          "score": "3:0",
-          "p": 6.81
-        },
-        {
-          "score": "1:1",
-          "p": 6.64
+          "score": "2:0",
+          "p": 8.59
         },
         {
           "score": "3:1",
-          "p": 6.62
+          "p": 8.17
+        },
+        {
+          "score": "3:0",
+          "p": 7.97
+        },
+        {
+          "score": "1:1",
+          "p": 6.34
         }
       ],
       "outcome": [
-        0.6770582209592787,
-        0.1656943014735432,
-        0.15724747756717922
+        0.7395057133200404,
+        0.1479655569306447,
+        0.11252872974931483
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 13,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13320,35 +13326,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 8.65
+          "p": 11.29
         },
         {
           "score": "1:2",
-          "p": 7.25
-        },
-        {
-          "score": "2:1",
-          "p": 6.75
+          "p": 8.88
         },
         {
           "score": "0:1",
-          "p": 5.99
+          "p": 8.1
         },
         {
-          "score": "2:2",
-          "p": 5.8
+          "score": "2:1",
+          "p": 7.86
+        },
+        {
+          "score": "1:0",
+          "p": 7.18
         }
       ],
       "outcome": [
-        0.36434787039754635,
-        0.21675966513809136,
-        0.4188924644643625
+        0.33865974267415494,
+        0.24353660607229285,
+        0.41780365125355234
       ],
       "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13361,35 +13367,35 @@
       "scores": [
         {
           "score": "1:2",
-          "p": 7.67
+          "p": 9.64
         },
         {
           "score": "1:1",
-          "p": 7.57
+          "p": 8.85
         },
         {
           "score": "0:2",
-          "p": 6.32
+          "p": 7.78
         },
         {
           "score": "0:1",
-          "p": 5.9
+          "p": 7.14
         },
         {
           "score": "1:3",
-          "p": 5.83
+          "p": 7.0
         }
       ],
       "outcome": [
-        0.25738203214136574,
-        0.1953296603635853,
-        0.5472883074950494
+        0.2100874370995483,
+        0.20232073313322424,
+        0.5875918297672272
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13402,35 +13408,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.27
+          "p": 12.37
         },
         {
           "score": "0:1",
-          "p": 9.31
+          "p": 11.89
         },
         {
           "score": "1:2",
-          "p": 7.92
+          "p": 9.18
         },
         {
           "score": "0:2",
-          "p": 7.56
+          "p": 8.82
         },
         {
-          "score": "0:0",
-          "p": 7.35
+          "score": "1:0",
+          "p": 8.33
         }
       ],
       "outcome": [
-        0.2962401281970819,
-        0.24033017649518018,
-        0.463429695307738
+        0.26528384454959764,
+        0.26051372470161144,
+        0.47420243074879065
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13443,35 +13449,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 9.64
-        },
-        {
-          "score": "2:1",
-          "p": 7.63
-        },
-        {
-          "score": "1:0",
-          "p": 7.55
+          "p": 11.79
         },
         {
           "score": "1:2",
-          "p": 6.71
+          "p": 8.68
         },
         {
           "score": "0:1",
-          "p": 6.6
+          "p": 8.68
+        },
+        {
+          "score": "2:1",
+          "p": 8.01
+        },
+        {
+          "score": "1:0",
+          "p": 8.01
         }
       ],
       "outcome": [
-        0.43130890210746986,
-        0.23027270669091818,
-        0.33841839120161177
+        0.34900551599252794,
+        0.25075550965845633,
+        0.40023897434901556
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 53,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13484,35 +13490,35 @@
       "scores": [
         {
           "score": "0:3",
-          "p": 8.21
-        },
-        {
-          "score": "0:2",
-          "p": 8.16
+          "p": 11.7
         },
         {
           "score": "0:4",
-          "p": 6.72
+          "p": 11.67
         },
         {
-          "score": "1:2",
-          "p": 6.61
+          "score": "0:5",
+          "p": 9.31
         },
         {
-          "score": "1:3",
-          "p": 6.56
+          "score": "0:2",
+          "p": 8.79
+        },
+        {
+          "score": "0:6",
+          "p": 6.19
         }
       ],
       "outcome": [
-        0.09334910864211618,
-        0.12469345143609568,
-        0.7819574399217883
+        0.0171663073385944,
+        0.04847206534834572,
+        0.9343616273130594
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13524,36 +13530,36 @@
       "away": "Gençlerbirligi",
       "scores": [
         {
-          "score": "2:0",
-          "p": 10.67
+          "score": "1:0",
+          "p": 14.31
         },
         {
-          "score": "1:0",
-          "p": 10.06
+          "score": "2:0",
+          "p": 14.19
         },
         {
           "score": "3:0",
-          "p": 8.15
-        },
-        {
-          "score": "2:1",
-          "p": 8.14
+          "p": 9.38
         },
         {
           "score": "1:1",
-          "p": 8.03
+          "p": 9.24
+        },
+        {
+          "score": "2:1",
+          "p": 9.16
         }
       ],
       "outcome": [
-        0.6704707845675143,
-        0.1876260903551076,
-        0.1419031250773787
+        0.6901091182820669,
+        0.19867376379911109,
+        0.11121711791882224
       ],
-      "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 35,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13566,35 +13572,35 @@
       "scores": [
         {
           "score": "1:1",
-          "p": 10.45
+          "p": 11.84
         },
         {
           "score": "1:0",
-          "p": 9.11
+          "p": 11.21
         },
         {
           "score": "2:1",
-          "p": 7.71
+          "p": 9.5
+        },
+        {
+          "score": "2:0",
+          "p": 8.99
         },
         {
           "score": "0:1",
-          "p": 7.69
-        },
-        {
-          "score": "0:0",
-          "p": 7.53
+          "p": 7.38
         }
       ],
       "outcome": [
-        0.43366397545536917,
-        0.2443054287561599,
-        0.32203059578847104
+        0.5010250348667733,
+        0.249004240420196,
+        0.24997072471303033
       ],
       "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13607,35 +13613,35 @@
       "scores": [
         {
           "score": "1:2",
-          "p": 6.81
+          "p": 8.71
         },
         {
           "score": "1:1",
-          "p": 6.68
+          "p": 8.37
         },
         {
           "score": "2:2",
-          "p": 5.85
+          "p": 6.99
         },
         {
           "score": "2:1",
-          "p": 5.61
+          "p": 6.72
         },
         {
           "score": "1:3",
-          "p": 5.2
+          "p": 6.04
         }
       ],
       "outcome": [
-        0.32213005592581195,
-        0.19165212247949412,
-        0.48621782159469473
+        0.30010889789168094,
+        0.2108867149871065,
+        0.48900438712121225
       ],
       "team_samples": 13,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13647,36 +13653,36 @@
       "away": "Trabzonspor",
       "scores": [
         {
-          "score": "1:1",
-          "p": 7.74
-        },
-        {
           "score": "2:1",
-          "p": 7.48
+          "p": 9.61
         },
         {
-          "score": "1:2",
-          "p": 5.79
+          "score": "1:1",
+          "p": 9.14
         },
         {
           "score": "2:0",
-          "p": 5.75
+          "p": 7.49
         },
         {
-          "score": "2:2",
-          "p": 5.72
+          "score": "1:0",
+          "p": 7.13
+        },
+        {
+          "score": "3:1",
+          "p": 6.73
         }
       ],
       "outcome": [
-        0.5010382649086211,
-        0.20179914865764478,
-        0.2971625864337342
+        0.5622821994538251,
+        0.20879243375975703,
+        0.2289253667864176
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13717,7 +13723,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13758,7 +13764,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13799,7 +13805,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13840,7 +13846,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13881,7 +13887,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13922,7 +13928,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13963,7 +13969,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14004,7 +14010,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14045,7 +14051,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14086,7 +14092,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14127,7 +14133,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14168,7 +14174,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14209,7 +14215,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14250,7 +14256,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14291,7 +14297,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14332,7 +14338,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14373,7 +14379,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14414,7 +14420,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14455,7 +14461,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14496,7 +14502,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14537,7 +14543,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14578,7 +14584,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14619,7 +14625,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14660,7 +14666,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14701,7 +14707,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14742,7 +14748,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14783,7 +14789,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14824,7 +14830,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14865,7 +14871,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14906,7 +14912,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14947,7 +14953,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14988,7 +14994,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15029,7 +15035,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15070,7 +15076,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15111,7 +15117,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15152,7 +15158,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15193,7 +15199,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15234,7 +15240,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15275,7 +15281,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15316,7 +15322,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15357,7 +15363,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15398,7 +15404,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15439,7 +15445,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15480,7 +15486,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15656,36 +15662,36 @@
       "away": "Besiktas",
       "scores": [
         {
-          "score": "1:2",
-          "p": 7.82
-        },
-        {
           "score": "0:2",
-          "p": 7.4
+          "p": 11.13
         },
         {
-          "score": "1:1",
-          "p": 7.35
+          "score": "0:3",
+          "p": 10.14
+        },
+        {
+          "score": "1:2",
+          "p": 8.68
         },
         {
           "score": "0:1",
-          "p": 6.58
+          "p": 8.14
         },
         {
           "score": "1:3",
-          "p": 6.27
+          "p": 7.91
         }
       ],
       "outcome": [
-        0.20213862692698095,
-        0.18374737566390756,
-        0.6141139974091114
+        0.0807182301121173,
+        0.13629574934949856,
+        0.7829860205383845
       ],
-      "team_samples": 12,
-      "samples": 115,
-      "model": "Kalibriertes Ensemble",
+      "team_samples": 52,
+      "samples": 337,
+      "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T06:05:40.856038+00:00",
+      "generated": "2026-12-01T06:37:22.941784+00:00",
       "home_crest": null,
       "away_crest": null
     }
@@ -34553,6 +34559,102 @@
     ],
     "Süper Lig": [
       {
+        "id": "TUR_1_super-lig:2026-09-04:Istanbul Basaksehir:Galatasaray",
+        "day": "2026-09-04",
+        "home": "Istanbul Basaksehir",
+        "away": "Galatasaray",
+        "actual": "2:3",
+        "scores": [
+          {
+            "score": "1:1",
+            "p": 12.74
+          },
+          {
+            "score": "0:1",
+            "p": 10.17
+          },
+          {
+            "score": "1:0",
+            "p": 8.93
+          },
+          {
+            "score": "1:2",
+            "p": 8.56
+          },
+          {
+            "score": "0:0",
+            "p": 7.86
+          }
+        ],
+        "samples": 249,
+        "model": "V6.1 Ensemble",
+        "league": "Süper Lig"
+      },
+      {
+        "id": "TUR_1_super-lig:2026-09-05:Erzurumspor:Konyaspor",
+        "day": "2026-09-05",
+        "home": "Erzurumspor",
+        "away": "Konyaspor",
+        "actual": "1:0",
+        "scores": [
+          {
+            "score": "1:1",
+            "p": 8.88
+          },
+          {
+            "score": "1:2",
+            "p": 8.55
+          },
+          {
+            "score": "2:1",
+            "p": 7.17
+          },
+          {
+            "score": "2:2",
+            "p": 7.02
+          },
+          {
+            "score": "1:3",
+            "p": 5.62
+          }
+        ],
+        "samples": 250,
+        "model": "V6.1 Ensemble",
+        "league": "Süper Lig"
+      },
+      {
+        "id": "TUR_1_super-lig:2026-09-05:Fenerbahçe:Besiktas",
+        "day": "2026-09-05",
+        "home": "Fenerbahçe",
+        "away": "Besiktas",
+        "actual": "1:2",
+        "scores": [
+          {
+            "score": "1:1",
+            "p": 10.49
+          },
+          {
+            "score": "2:1",
+            "p": 9.71
+          },
+          {
+            "score": "1:0",
+            "p": 8.68
+          },
+          {
+            "score": "2:0",
+            "p": 8.45
+          },
+          {
+            "score": "3:1",
+            "p": 6.16
+          }
+        ],
+        "samples": 250,
+        "model": "V6.1 Ensemble",
+        "league": "Süper Lig"
+      },
+      {
         "id": "TUR_1_super-lig:2026-09-06:Kasimpasa:Amedspor",
         "day": "2026-09-06",
         "home": "Kasimpasa",
@@ -34560,27 +34662,27 @@
         "actual": "2:2",
         "scores": [
           {
-            "score": "1:1",
-            "p": 12.51
-          },
-          {
             "score": "1:0",
-            "p": 11.65
+            "p": 13.98
           },
           {
-            "score": "2:1",
-            "p": 9.25
-          },
-          {
-            "score": "2:0",
-            "p": 8.98
+            "score": "1:1",
+            "p": 12.99
           },
           {
             "score": "0:0",
-            "p": 8.13
+            "p": 10.74
+          },
+          {
+            "score": "2:0",
+            "p": 9.68
+          },
+          {
+            "score": "0:1",
+            "p": 9.14
           }
         ],
-        "samples": 30,
+        "samples": 252,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34593,26 +34695,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.65
+            "p": 13.23
           },
           {
             "score": "1:0",
-            "p": 12.47
-          },
-          {
-            "score": "0:1",
-            "p": 11.49
+            "p": 12.09
           },
           {
             "score": "0:0",
-            "p": 11.46
+            "p": 9.85
+          },
+          {
+            "score": "0:1",
+            "p": 9.82
           },
           {
             "score": "2:1",
-            "p": 7.63
+            "p": 8.39
           }
         ],
-        "samples": 30,
+        "samples": 252,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34625,26 +34727,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.1
-          },
-          {
-            "score": "1:0",
-            "p": 10.66
+            "p": 13.2
           },
           {
             "score": "0:1",
-            "p": 9.6
+            "p": 10.54
+          },
+          {
+            "score": "1:0",
+            "p": 10.3
           },
           {
             "score": "0:0",
-            "p": 8.64
+            "p": 9.05
           },
           {
-            "score": "2:1",
-            "p": 8.36
+            "score": "1:2",
+            "p": 7.96
           }
         ],
-        "samples": 30,
+        "samples": 252,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34657,26 +34759,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.05
-          },
-          {
-            "score": "1:0",
-            "p": 10.2
+            "p": 13.08
           },
           {
             "score": "0:1",
-            "p": 9.72
+            "p": 10.14
+          },
+          {
+            "score": "1:0",
+            "p": 9.94
           },
           {
             "score": "0:0",
-            "p": 8.41
+            "p": 8.52
           },
           {
-            "score": "2:1",
-            "p": 8.21
+            "score": "1:2",
+            "p": 8.06
           }
         ],
-        "samples": 30,
+        "samples": 252,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34689,26 +34791,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.59
-          },
-          {
-            "score": "0:1",
-            "p": 12.04
+            "p": 13.34
           },
           {
             "score": "1:0",
-            "p": 11.28
+            "p": 12.66
           },
           {
             "score": "0:0",
-            "p": 10.94
+            "p": 10.71
           },
           {
-            "score": "1:2",
-            "p": 7.69
+            "score": "0:1",
+            "p": 10.36
+          },
+          {
+            "score": "2:1",
+            "p": 8.14
           }
         ],
-        "samples": 34,
+        "samples": 256,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34721,26 +34823,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.75
+            "p": 12.85
           },
           {
             "score": "1:0",
-            "p": 9.44
+            "p": 9.9
           },
           {
             "score": "0:1",
-            "p": 9.17
+            "p": 9.27
           },
           {
             "score": "2:1",
-            "p": 8.29
+            "p": 8.36
           },
           {
-            "score": "1:2",
-            "p": 8.06
+            "score": "0:0",
+            "p": 7.91
           }
         ],
-        "samples": 34,
+        "samples": 256,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34752,27 +34854,27 @@
         "actual": "3:0",
         "scores": [
           {
-            "score": "2:0",
-            "p": 9.53
+            "score": "2:1",
+            "p": 9.66
           },
           {
-            "score": "2:1",
-            "p": 9.48
+            "score": "2:0",
+            "p": 9.43
           },
           {
             "score": "1:1",
-            "p": 7.85
+            "p": 8.59
           },
           {
-            "score": "3:0",
-            "p": 7.84
+            "score": "1:0",
+            "p": 8.05
           },
           {
             "score": "3:1",
-            "p": 7.79
+            "p": 7.43
           }
         ],
-        "samples": 36,
+        "samples": 258,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34785,26 +34887,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.22
+            "p": 13.07
           },
           {
             "score": "0:1",
-            "p": 10.96
+            "p": 11.83
           },
           {
             "score": "1:0",
-            "p": 9.92
+            "p": 9.36
           },
           {
             "score": "0:0",
-            "p": 9.07
+            "p": 9.3
           },
           {
             "score": "1:2",
-            "p": 8.25
+            "p": 8.58
           }
         ],
-        "samples": 37,
+        "samples": 259,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34817,26 +34919,26 @@
         "scores": [
           {
             "score": "2:1",
-            "p": 7.39
-          },
-          {
-            "score": "2:2",
-            "p": 7.14
+            "p": 7.99
           },
           {
             "score": "1:1",
-            "p": 6.5
+            "p": 7.07
           },
           {
-            "score": "1:2",
-            "p": 6.16
+            "score": "2:2",
+            "p": 6.93
           },
           {
             "score": "3:1",
-            "p": 5.71
+            "p": 6.16
+          },
+          {
+            "score": "1:2",
+            "p": 5.99
           }
         ],
-        "samples": 37,
+        "samples": 259,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34849,26 +34951,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.89
+            "p": 9.7
           },
           {
             "score": "2:1",
-            "p": 9.54
-          },
-          {
-            "score": "2:0",
-            "p": 7.26
-          },
-          {
-            "score": "1:0",
-            "p": 7.18
+            "p": 9.22
           },
           {
             "score": "1:2",
-            "p": 6.38
+            "p": 6.85
+          },
+          {
+            "score": "2:2",
+            "p": 6.64
+          },
+          {
+            "score": "1:0",
+            "p": 6.41
           }
         ],
-        "samples": 37,
+        "samples": 259,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34881,26 +34983,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.9
+            "p": 12.73
           },
           {
             "score": "0:1",
-            "p": 9.75
-          },
-          {
-            "score": "1:0",
-            "p": 9.53
+            "p": 10.96
           },
           {
             "score": "1:2",
-            "p": 8.18
+            "p": 8.8
           },
           {
-            "score": "2:1",
-            "p": 8.0
+            "score": "1:0",
+            "p": 8.65
+          },
+          {
+            "score": "0:0",
+            "p": 8.2
           }
         ],
-        "samples": 37,
+        "samples": 259,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34913,26 +35015,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.35
+            "p": 12.97
           },
           {
             "score": "1:0",
-            "p": 11.04
+            "p": 10.41
           },
           {
             "score": "0:1",
-            "p": 10.42
-          },
-          {
-            "score": "0:0",
-            "p": 9.49
+            "p": 9.33
           },
           {
             "score": "2:1",
-            "p": 8.02
+            "p": 8.44
+          },
+          {
+            "score": "0:0",
+            "p": 8.33
           }
         ],
-        "samples": 41,
+        "samples": 263,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34945,26 +35047,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.3
+            "p": 10.4
           },
           {
             "score": "2:1",
-            "p": 9.93
-          },
-          {
-            "score": "2:0",
-            "p": 9.41
+            "p": 9.94
           },
           {
             "score": "1:0",
-            "p": 9.35
+            "p": 9.63
+          },
+          {
+            "score": "2:0",
+            "p": 9.58
           },
           {
             "score": "3:1",
-            "p": 6.52
+            "p": 6.46
           }
         ],
-        "samples": 41,
+        "samples": 263,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -34977,26 +35079,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.1
+            "p": 9.65
           },
           {
             "score": "2:1",
-            "p": 9.12
+            "p": 9.62
           },
           {
-            "score": "1:2",
-            "p": 7.21
-          },
-          {
-            "score": "2:2",
-            "p": 6.65
+            "score": "2:0",
+            "p": 8.66
           },
           {
             "score": "1:0",
+            "p": 8.18
+          },
+          {
+            "score": "3:1",
             "p": 6.6
           }
         ],
-        "samples": 41,
+        "samples": 263,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35009,26 +35111,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.37
+            "p": 10.76
           },
           {
             "score": "0:1",
-            "p": 9.36
+            "p": 9.9
           },
           {
             "score": "1:2",
-            "p": 8.82
+            "p": 9.45
           },
           {
-            "score": "1:0",
-            "p": 8.1
+            "score": "0:2",
+            "p": 9.38
           },
           {
-            "score": "2:1",
-            "p": 7.66
+            "score": "0:3",
+            "p": 5.98
           }
         ],
-        "samples": 44,
+        "samples": 266,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35041,26 +35143,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.52
-          },
-          {
-            "score": "2:1",
-            "p": 9.69
+            "p": 11.43
           },
           {
             "score": "1:0",
-            "p": 8.23
+            "p": 9.89
+          },
+          {
+            "score": "2:1",
+            "p": 9.64
           },
           {
             "score": "2:0",
-            "p": 7.94
+            "p": 8.7
           },
           {
-            "score": "1:2",
-            "p": 6.3
+            "score": "0:1",
+            "p": 6.33
           }
         ],
-        "samples": 45,
+        "samples": 267,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35073,26 +35175,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.84
+            "p": 12.68
           },
           {
             "score": "1:0",
-            "p": 10.63
+            "p": 12.18
           },
           {
-            "score": "0:1",
-            "p": 8.79
+            "score": "2:0",
+            "p": 9.03
           },
           {
             "score": "2:1",
-            "p": 8.76
+            "p": 9.02
           },
           {
             "score": "0:0",
-            "p": 8.08
+            "p": 8.81
           }
         ],
-        "samples": 46,
+        "samples": 268,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35105,26 +35207,26 @@
         "scores": [
           {
             "score": "1:0",
-            "p": 13.57
+            "p": 13.74
           },
           {
             "score": "1:1",
-            "p": 13.12
+            "p": 12.83
           },
           {
             "score": "0:0",
-            "p": 10.57
-          },
-          {
-            "score": "0:1",
-            "p": 9.34
+            "p": 10.21
           },
           {
             "score": "2:0",
-            "p": 9.27
+            "p": 9.86
+          },
+          {
+            "score": "2:1",
+            "p": 8.86
           }
         ],
-        "samples": 46,
+        "samples": 268,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35137,26 +35239,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.38
-          },
-          {
-            "score": "2:1",
-            "p": 9.91
+            "p": 11.15
           },
           {
             "score": "1:0",
-            "p": 9.28
+            "p": 10.03
+          },
+          {
+            "score": "2:1",
+            "p": 9.76
           },
           {
             "score": "2:0",
-            "p": 9.23
+            "p": 9.12
           },
           {
-            "score": "3:1",
-            "p": 6.44
+            "score": "0:0",
+            "p": 5.99
           }
         ],
-        "samples": 46,
+        "samples": 268,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35169,26 +35271,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.15
+            "p": 9.39
           },
           {
             "score": "2:1",
-            "p": 8.8
+            "p": 8.38
           },
           {
             "score": "1:2",
-            "p": 7.07
+            "p": 7.65
           },
           {
             "score": "2:2",
-            "p": 6.93
+            "p": 6.91
           },
           {
-            "score": "3:1",
-            "p": 5.77
+            "score": "1:0",
+            "p": 5.4
           }
         ],
-        "samples": 46,
+        "samples": 268,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35201,26 +35303,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 13.32
+            "p": 12.69
           },
           {
             "score": "0:1",
-            "p": 12.05
-          },
-          {
-            "score": "1:0",
-            "p": 9.94
-          },
-          {
-            "score": "0:0",
-            "p": 9.89
+            "p": 11.68
           },
           {
             "score": "1:2",
-            "p": 8.36
+            "p": 9.05
+          },
+          {
+            "score": "0:2",
+            "p": 8.68
+          },
+          {
+            "score": "0:0",
+            "p": 8.51
           }
         ],
-        "samples": 50,
+        "samples": 272,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35233,26 +35335,26 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 10.06
+            "p": 9.28
           },
           {
             "score": "2:1",
-            "p": 9.93
+            "p": 9.16
           },
           {
             "score": "1:1",
-            "p": 9.77
-          },
-          {
-            "score": "1:0",
-            "p": 9.51
+            "p": 7.91
           },
           {
             "score": "3:0",
-            "p": 6.96
+            "p": 7.72
+          },
+          {
+            "score": "1:0",
+            "p": 7.47
           }
         ],
-        "samples": 50,
+        "samples": 272,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35264,27 +35366,27 @@
         "actual": "3:2",
         "scores": [
           {
-            "score": "2:0",
-            "p": 11.88
-          },
-          {
             "score": "1:0",
-            "p": 11.23
+            "p": 11.71
           },
           {
-            "score": "2:1",
-            "p": 9.75
+            "score": "2:0",
+            "p": 11.33
           },
           {
             "score": "1:1",
-            "p": 9.56
+            "p": 10.5
+          },
+          {
+            "score": "2:1",
+            "p": 9.76
           },
           {
             "score": "3:0",
-            "p": 8.25
+            "p": 7.22
           }
         ],
-        "samples": 50,
+        "samples": 272,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35297,26 +35399,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.35
+            "p": 10.36
           },
           {
             "score": "0:1",
-            "p": 9.93
+            "p": 10.15
+          },
+          {
+            "score": "0:2",
+            "p": 10.12
           },
           {
             "score": "1:2",
             "p": 9.92
           },
           {
-            "score": "0:2",
-            "p": 9.92
-          },
-          {
             "score": "0:3",
-            "p": 6.49
+            "p": 6.61
           }
         ],
-        "samples": 50,
+        "samples": 272,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35329,26 +35431,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.5
+            "p": 11.72
           },
           {
             "score": "1:0",
-            "p": 9.41
+            "p": 9.77
           },
           {
             "score": "2:1",
-            "p": 8.68
+            "p": 9.35
+          },
+          {
+            "score": "2:0",
+            "p": 8.24
           },
           {
             "score": "0:1",
-            "p": 8.39
-          },
-          {
-            "score": "1:2",
-            "p": 7.77
+            "p": 6.9
           }
         ],
-        "samples": 54,
+        "samples": 276,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35361,26 +35463,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 11.49
+            "p": 11.52
           },
           {
             "score": "2:1",
-            "p": 9.41
+            "p": 9.17
           },
           {
             "score": "1:0",
-            "p": 8.88
-          },
-          {
-            "score": "2:0",
-            "p": 7.61
+            "p": 8.44
           },
           {
             "score": "1:2",
-            "p": 6.98
+            "p": 7.38
+          },
+          {
+            "score": "2:0",
+            "p": 7.05
           }
         ],
-        "samples": 55,
+        "samples": 277,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35392,27 +35494,27 @@
         "actual": "0:0",
         "scores": [
           {
-            "score": "2:0",
-            "p": 11.53
+            "score": "1:0",
+            "p": 11.33
           },
           {
-            "score": "1:0",
-            "p": 11.49
+            "score": "2:0",
+            "p": 10.86
           },
           {
             "score": "1:1",
-            "p": 10.18
+            "p": 10.69
           },
           {
             "score": "2:1",
-            "p": 9.83
+            "p": 9.86
           },
           {
             "score": "3:0",
-            "p": 7.58
+            "p": 6.82
           }
         ],
-        "samples": 55,
+        "samples": 277,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35425,26 +35527,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.87
+            "p": 11.32
           },
           {
             "score": "1:2",
-            "p": 8.87
-          },
-          {
-            "score": "2:1",
-            "p": 7.8
+            "p": 9.1
           },
           {
             "score": "0:1",
-            "p": 7.07
+            "p": 8.1
           },
           {
-            "score": "2:2",
-            "p": 6.49
+            "score": "2:1",
+            "p": 7.46
+          },
+          {
+            "score": "0:2",
+            "p": 6.8
           }
         ],
-        "samples": 55,
+        "samples": 277,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35456,27 +35558,27 @@
         "actual": "0:3",
         "scores": [
           {
-            "score": "1:1",
-            "p": 13.64
+            "score": "0:1",
+            "p": 13.09
           },
           {
-            "score": "0:1",
-            "p": 12.5
+            "score": "1:1",
+            "p": 12.65
           },
           {
             "score": "0:0",
-            "p": 11.33
+            "p": 9.86
+          },
+          {
+            "score": "0:2",
+            "p": 9.55
           },
           {
             "score": "1:0",
-            "p": 11.31
-          },
-          {
-            "score": "1:2",
-            "p": 7.72
+            "p": 8.76
           }
         ],
-        "samples": 55,
+        "samples": 277,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35488,27 +35590,27 @@
         "actual": "0:0",
         "scores": [
           {
-            "score": "1:0",
-            "p": 11.33
+            "score": "1:1",
+            "p": 11.55
           },
           {
-            "score": "1:1",
-            "p": 11.18
+            "score": "1:0",
+            "p": 11.11
           },
           {
             "score": "2:0",
-            "p": 10.34
+            "p": 9.72
           },
           {
             "score": "2:1",
-            "p": 9.82
+            "p": 9.7
           },
           {
             "score": "0:0",
-            "p": 6.66
+            "p": 6.84
           }
         ],
-        "samples": 59,
+        "samples": 281,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35521,26 +35623,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.78
+            "p": 9.47
           },
           {
             "score": "1:2",
-            "p": 8.31
+            "p": 8.84
           },
           {
             "score": "2:1",
-            "p": 8.06
+            "p": 7.2
           },
           {
             "score": "2:2",
-            "p": 6.98
+            "p": 6.84
           },
           {
             "score": "0:1",
-            "p": 5.51
+            "p": 5.8
           }
         ],
-        "samples": 59,
+        "samples": 281,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35553,26 +35655,26 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 11.23
+            "p": 11.41
           },
           {
             "score": "1:0",
-            "p": 10.44
-          },
-          {
-            "score": "2:1",
-            "p": 9.84
+            "p": 11.12
           },
           {
             "score": "1:1",
-            "p": 9.5
+            "p": 9.94
+          },
+          {
+            "score": "2:1",
+            "p": 9.83
           },
           {
             "score": "3:0",
-            "p": 7.92
+            "p": 7.69
           }
         ],
-        "samples": 59,
+        "samples": 281,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35585,26 +35687,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.51
+            "p": 10.47
           },
           {
             "score": "1:2",
-            "p": 8.6
+            "p": 8.87
           },
           {
             "score": "2:1",
-            "p": 8.04
-          },
-          {
-            "score": "2:2",
-            "p": 6.71
+            "p": 7.66
           },
           {
             "score": "0:1",
-            "p": 6.39
+            "p": 6.69
+          },
+          {
+            "score": "2:2",
+            "p": 6.59
           }
         ],
-        "samples": 62,
+        "samples": 284,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35617,26 +35719,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.64
+            "p": 12.67
           },
           {
             "score": "0:1",
-            "p": 9.89
+            "p": 10.02
           },
           {
             "score": "1:2",
-            "p": 8.73
+            "p": 8.74
           },
           {
             "score": "1:0",
-            "p": 8.55
+            "p": 8.59
           },
           {
-            "score": "2:1",
-            "p": 7.58
+            "score": "0:0",
+            "p": 7.54
           }
         ],
-        "samples": 63,
+        "samples": 285,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35649,26 +35751,26 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 12.1
+            "p": 11.59
           },
           {
             "score": "1:0",
-            "p": 11.14
+            "p": 10.78
           },
           {
             "score": "2:1",
-            "p": 9.66
+            "p": 9.65
           },
           {
             "score": "1:1",
-            "p": 9.23
+            "p": 9.38
           },
           {
             "score": "3:0",
-            "p": 8.64
+            "p": 8.25
           }
         ],
-        "samples": 64,
+        "samples": 286,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35681,26 +35783,26 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 11.08
+            "p": 10.59
           },
           {
             "score": "2:1",
-            "p": 9.64
+            "p": 9.49
           },
           {
             "score": "1:0",
-            "p": 9.46
-          },
-          {
-            "score": "1:1",
-            "p": 8.57
+            "p": 8.7
           },
           {
             "score": "3:0",
-            "p": 8.51
+            "p": 8.47
+          },
+          {
+            "score": "1:1",
+            "p": 8.15
           }
         ],
-        "samples": 64,
+        "samples": 286,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35713,26 +35815,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.3
+            "p": 9.72
           },
           {
             "score": "1:2",
-            "p": 8.11
+            "p": 8.43
           },
           {
             "score": "2:1",
-            "p": 7.98
+            "p": 7.72
           },
           {
             "score": "2:2",
-            "p": 7.08
+            "p": 6.75
           },
           {
             "score": "0:1",
-            "p": 5.05
+            "p": 5.8
           }
         ],
-        "samples": 64,
+        "samples": 286,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35745,26 +35847,26 @@
         "scores": [
           {
             "score": "2:1",
-            "p": 9.54
-          },
-          {
-            "score": "1:1",
-            "p": 8.75
+            "p": 9.3
           },
           {
             "score": "2:0",
-            "p": 7.49
+            "p": 8.05
+          },
+          {
+            "score": "1:1",
+            "p": 8.01
           },
           {
             "score": "3:1",
-            "p": 7.07
+            "p": 7.44
           },
           {
             "score": "1:0",
-            "p": 6.57
+            "p": 6.54
           }
         ],
-        "samples": 64,
+        "samples": 286,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35777,26 +35879,26 @@
         "scores": [
           {
             "score": "1:0",
-            "p": 14.58
+            "p": 13.8
           },
           {
             "score": "1:1",
-            "p": 13.55
+            "p": 13.72
           },
           {
             "score": "0:0",
-            "p": 13.14
+            "p": 13.4
           },
           {
             "score": "0:1",
-            "p": 11.27
+            "p": 12.31
           },
           {
             "score": "2:0",
-            "p": 8.58
+            "p": 7.55
           }
         ],
-        "samples": 68,
+        "samples": 290,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35809,26 +35911,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 11.37
+            "p": 11.85
           },
           {
             "score": "2:1",
-            "p": 9.42
+            "p": 9.12
           },
           {
             "score": "1:0",
-            "p": 8.68
-          },
-          {
-            "score": "2:0",
-            "p": 7.54
+            "p": 8.86
           },
           {
             "score": "1:2",
-            "p": 6.97
+            "p": 7.44
+          },
+          {
+            "score": "0:1",
+            "p": 7.19
           }
         ],
-        "samples": 68,
+        "samples": 290,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35841,26 +35943,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.63
+            "p": 9.97
           },
           {
             "score": "2:1",
-            "p": 9.62
-          },
-          {
-            "score": "1:0",
-            "p": 8.09
+            "p": 9.81
           },
           {
             "score": "2:0",
-            "p": 7.65
+            "p": 8.74
           },
           {
-            "score": "1:2",
-            "p": 6.55
+            "score": "1:0",
+            "p": 8.45
+          },
+          {
+            "score": "3:1",
+            "p": 6.6
           }
         ],
-        "samples": 68,
+        "samples": 290,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35872,27 +35974,27 @@
         "actual": "2:0",
         "scores": [
           {
-            "score": "2:0",
-            "p": 9.98
-          },
-          {
             "score": "2:1",
-            "p": 9.54
-          },
-          {
-            "score": "3:0",
-            "p": 8.09
-          },
-          {
-            "score": "1:0",
-            "p": 8.06
+            "p": 9.7
           },
           {
             "score": "1:1",
-            "p": 8.0
+            "p": 9.3
+          },
+          {
+            "score": "2:0",
+            "p": 8.85
+          },
+          {
+            "score": "1:0",
+            "p": 8.09
+          },
+          {
+            "score": "3:1",
+            "p": 6.95
           }
         ],
-        "samples": 71,
+        "samples": 293,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35905,15 +36007,15 @@
         "scores": [
           {
             "score": "1:0",
-            "p": 14.95
+            "p": 14.78
           },
           {
             "score": "1:1",
-            "p": 12.96
+            "p": 12.93
           },
           {
             "score": "0:0",
-            "p": 11.6
+            "p": 11.35
           },
           {
             "score": "2:0",
@@ -35921,10 +36023,10 @@
           },
           {
             "score": "0:1",
-            "p": 9.22
+            "p": 9.1
           }
         ],
-        "samples": 72,
+        "samples": 294,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35937,26 +36039,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 11.42
+            "p": 11.45
           },
           {
             "score": "0:1",
-            "p": 10.36
+            "p": 10.38
           },
           {
             "score": "1:2",
-            "p": 9.7
+            "p": 9.6
           },
           {
             "score": "0:2",
-            "p": 9.2
+            "p": 9.14
           },
           {
             "score": "0:0",
-            "p": 6.33
+            "p": 6.44
           }
         ],
-        "samples": 73,
+        "samples": 295,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -35968,27 +36070,27 @@
         "actual": "1:3",
         "scores": [
           {
-            "score": "1:0",
-            "p": 14.11
-          },
-          {
             "score": "1:1",
-            "p": 13.7
+            "p": 13.73
           },
           {
             "score": "0:0",
-            "p": 13.47
+            "p": 13.46
+          },
+          {
+            "score": "1:0",
+            "p": 13.36
           },
           {
             "score": "0:1",
-            "p": 12.07
+            "p": 12.8
           },
           {
             "score": "2:0",
-            "p": 7.85
+            "p": 7.08
           }
         ],
-        "samples": 73,
+        "samples": 295,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -36001,26 +36103,26 @@
         "scores": [
           {
             "score": "1:2",
-            "p": 9.18
+            "p": 9.27
           },
           {
             "score": "1:1",
-            "p": 8.14
-          },
-          {
-            "score": "1:3",
-            "p": 7.08
+            "p": 9.11
           },
           {
             "score": "0:2",
-            "p": 6.78
+            "p": 6.7
+          },
+          {
+            "score": "1:3",
+            "p": 6.47
           },
           {
             "score": "2:2",
-            "p": 6.24
+            "p": 6.42
           }
         ],
-        "samples": 73,
+        "samples": 295,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -36033,26 +36135,26 @@
         "scores": [
           {
             "score": "1:0",
-            "p": 15.61
+            "p": 15.24
           },
           {
             "score": "1:1",
-            "p": 12.08
-          },
-          {
-            "score": "2:0",
-            "p": 11.89
+            "p": 12.71
           },
           {
             "score": "0:0",
-            "p": 10.8
+            "p": 11.47
           },
           {
-            "score": "2:1",
-            "p": 8.88
+            "score": "2:0",
+            "p": 10.7
+          },
+          {
+            "score": "0:1",
+            "p": 8.83
           }
         ],
-        "samples": 76,
+        "samples": 298,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -36065,26 +36167,26 @@
         "scores": [
           {
             "score": "1:2",
-            "p": 7.87
+            "p": 7.89
           },
           {
             "score": "1:3",
-            "p": 6.87
+            "p": 6.89
           },
           {
             "score": "2:2",
-            "p": 6.55
+            "p": 6.54
           },
           {
             "score": "1:1",
-            "p": 6.13
+            "p": 6.15
           },
           {
             "score": "2:3",
-            "p": 5.72
+            "p": 5.71
           }
         ],
-        "samples": 76,
+        "samples": 298,
         "model": "V6.1 Ensemble",
         "league": "Süper Lig"
       },
@@ -36097,27 +36199,27 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 12.47
+            "p": 12.2
           },
           {
             "score": "1:0",
-            "p": 10.28
+            "p": 10.15
           },
           {
             "score": "3:0",
-            "p": 9.94
+            "p": 9.78
           },
           {
             "score": "2:1",
-            "p": 9.22
+            "p": 9.28
           },
           {
             "score": "1:1",
-            "p": 7.88
+            "p": 7.71
           }
         ],
-        "samples": 78,
-        "model": "V6.1 Ensemble",
+        "samples": 300,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36129,27 +36231,27 @@
         "scores": [
           {
             "score": "0:1",
-            "p": 13.22
-          },
-          {
-            "score": "1:1",
-            "p": 11.56
+            "p": 13.63
           },
           {
             "score": "0:2",
-            "p": 11.31
+            "p": 12.85
+          },
+          {
+            "score": "1:1",
+            "p": 10.11
           },
           {
             "score": "1:2",
-            "p": 9.52
+            "p": 9.53
           },
           {
-            "score": "0:0",
-            "p": 8.23
+            "score": "0:3",
+            "p": 8.07
           }
         ],
-        "samples": 78,
-        "model": "V6.1 Ensemble",
+        "samples": 300,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36161,27 +36263,27 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.61
+            "p": 11.94
           },
           {
             "score": "0:1",
-            "p": 9.2
-          },
-          {
-            "score": "1:0",
-            "p": 8.92
+            "p": 9.01
           },
           {
             "score": "1:2",
-            "p": 8.34
+            "p": 8.72
+          },
+          {
+            "score": "1:0",
+            "p": 8.17
           },
           {
             "score": "2:1",
-            "p": 8.1
+            "p": 7.91
           }
         ],
-        "samples": 78,
-        "model": "V6.1 Ensemble",
+        "samples": 300,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36192,27 +36294,27 @@
         "actual": "0:4",
         "scores": [
           {
-            "score": "1:1",
-            "p": 13.33
-          },
-          {
             "score": "0:1",
-            "p": 12.59
+            "p": 14.39
           },
           {
-            "score": "1:0",
-            "p": 11.38
+            "score": "1:1",
+            "p": 12.41
+          },
+          {
+            "score": "0:2",
+            "p": 10.38
           },
           {
             "score": "0:0",
-            "p": 10.74
+            "p": 9.97
           },
           {
             "score": "1:2",
-            "p": 7.81
+            "p": 8.95
           }
         ],
-        "samples": 81,
+        "samples": 303,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36225,26 +36327,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 11.05
+            "p": 11.08
           },
           {
             "score": "2:1",
-            "p": 8.88
+            "p": 8.87
           },
           {
             "score": "1:2",
-            "p": 7.86
+            "p": 7.87
           },
           {
             "score": "1:0",
-            "p": 7.77
+            "p": 7.79
           },
           {
             "score": "0:1",
-            "p": 6.88
+            "p": 6.92
           }
         ],
-        "samples": 82,
+        "samples": 304,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36257,26 +36359,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.6
+            "p": 13.06
           },
           {
             "score": "1:0",
-            "p": 11.71
-          },
-          {
-            "score": "2:1",
-            "p": 8.93
+            "p": 11.89
           },
           {
             "score": "0:1",
-            "p": 8.9
+            "p": 10.26
           },
           {
-            "score": "2:0",
-            "p": 8.29
+            "score": "0:0",
+            "p": 9.35
+          },
+          {
+            "score": "2:1",
+            "p": 8.31
           }
         ],
-        "samples": 82,
+        "samples": 304,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36288,27 +36390,27 @@
         "actual": "1:2",
         "scores": [
           {
-            "score": "2:1",
-            "p": 8.08
-          },
-          {
             "score": "3:1",
-            "p": 7.06
+            "p": 7.83
           },
           {
-            "score": "2:2",
-            "p": 6.45
+            "score": "2:1",
+            "p": 7.61
           },
           {
-            "score": "1:1",
-            "p": 6.17
+            "score": "4:1",
+            "p": 6.03
           },
           {
-            "score": "3:2",
+            "score": "3:0",
+            "p": 5.79
+          },
+          {
+            "score": "2:0",
             "p": 5.63
           }
         ],
-        "samples": 82,
+        "samples": 304,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36320,27 +36422,27 @@
         "actual": "5:1",
         "scores": [
           {
-            "score": "3:0",
-            "p": 12.63
-          },
-          {
             "score": "4:0",
-            "p": 12.06
+            "p": 12.15
           },
           {
-            "score": "2:0",
-            "p": 9.92
+            "score": "3:0",
+            "p": 11.85
           },
           {
             "score": "5:0",
-            "p": 9.21
+            "p": 9.96
           },
           {
-            "score": "3:1",
-            "p": 6.04
+            "score": "2:0",
+            "p": 8.67
+          },
+          {
+            "score": "6:0",
+            "p": 6.81
           }
         ],
-        "samples": 85,
+        "samples": 307,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36352,27 +36454,27 @@
         "actual": "5:2",
         "scores": [
           {
-            "score": "2:0",
-            "p": 11.18
-          },
-          {
-            "score": "1:0",
-            "p": 10.31
+            "score": "1:1",
+            "p": 9.97
           },
           {
             "score": "2:1",
-            "p": 9.81
+            "p": 9.95
           },
           {
-            "score": "1:1",
-            "p": 9.04
+            "score": "1:0",
+            "p": 9.61
           },
           {
-            "score": "3:0",
-            "p": 8.09
+            "score": "2:0",
+            "p": 9.58
+          },
+          {
+            "score": "3:1",
+            "p": 6.62
           }
         ],
-        "samples": 85,
+        "samples": 307,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36384,27 +36486,27 @@
         "actual": "2:0",
         "scores": [
           {
-            "score": "2:0",
-            "p": 11.7
-          },
-          {
             "score": "3:0",
-            "p": 9.99
+            "p": 10.95
           },
           {
-            "score": "1:0",
-            "p": 9.13
+            "score": "2:0",
+            "p": 10.95
           },
           {
-            "score": "2:1",
-            "p": 9.03
+            "score": "4:0",
+            "p": 8.22
           },
           {
             "score": "3:1",
-            "p": 7.71
+            "p": 7.84
+          },
+          {
+            "score": "2:1",
+            "p": 7.84
           }
         ],
-        "samples": 85,
+        "samples": 307,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36417,26 +36519,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.61
+            "p": 12.28
           },
           {
             "score": "1:0",
-            "p": 10.24
+            "p": 11.71
           },
           {
             "score": "2:1",
-            "p": 9.91
+            "p": 9.24
           },
           {
             "score": "2:0",
-            "p": 9.56
+            "p": 8.81
           },
           {
-            "score": "3:1",
-            "p": 6.17
+            "score": "0:1",
+            "p": 8.17
           }
         ],
-        "samples": 85,
+        "samples": 307,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36449,26 +36551,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 12.67
+            "p": 12.47
           },
           {
             "score": "1:0",
-            "p": 10.09
+            "p": 10.2
           },
           {
             "score": "0:1",
-            "p": 9.74
+            "p": 8.99
           },
           {
             "score": "2:1",
-            "p": 8.24
+            "p": 8.65
           },
           {
             "score": "1:2",
-            "p": 7.96
+            "p": 7.63
           }
         ],
-        "samples": 89,
+        "samples": 311,
         "model": "Elo + Tore",
         "league": "Süper Lig"
       },
@@ -36481,26 +36583,26 @@
         "scores": [
           {
             "score": "0:1",
-            "p": 9.87
-          },
-          {
-            "score": "1:1",
-            "p": 9.8
+            "p": 11.16
           },
           {
             "score": "0:2",
-            "p": 8.72
+            "p": 9.71
+          },
+          {
+            "score": "1:1",
+            "p": 9.56
           },
           {
             "score": "1:2",
-            "p": 8.25
+            "p": 8.09
           },
           {
             "score": "0:0",
-            "p": 7.12
+            "p": 8.03
           }
         ],
-        "samples": 90,
+        "samples": 312,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36513,26 +36615,26 @@
         "scores": [
           {
             "score": "0:1",
-            "p": 10.26
+            "p": 11.25
           },
           {
             "score": "1:1",
-            "p": 10.08
+            "p": 10.39
           },
           {
             "score": "0:2",
-            "p": 8.74
-          },
-          {
-            "score": "1:2",
-            "p": 8.19
+            "p": 9.01
           },
           {
             "score": "0:0",
-            "p": 7.66
+            "p": 8.81
+          },
+          {
+            "score": "1:2",
+            "p": 8.02
           }
         ],
-        "samples": 91,
+        "samples": 313,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36545,26 +36647,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.98
+            "p": 10.29
           },
           {
             "score": "0:1",
-            "p": 8.33
-          },
-          {
-            "score": "1:2",
-            "p": 7.79
+            "p": 8.44
           },
           {
             "score": "1:0",
-            "p": 6.92
+            "p": 8.03
           },
           {
-            "score": "0:2",
-            "p": 6.85
+            "score": "1:2",
+            "p": 7.34
+          },
+          {
+            "score": "0:0",
+            "p": 7.29
           }
         ],
-        "samples": 91,
+        "samples": 313,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36577,26 +36679,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 8.06
+            "p": 8.4
           },
           {
             "score": "2:1",
-            "p": 7.68
-          },
-          {
-            "score": "2:0",
-            "p": 6.15
+            "p": 7.25
           },
           {
             "score": "1:0",
-            "p": 6.11
+            "p": 7.17
           },
           {
-            "score": "1:2",
-            "p": 5.77
+            "score": "2:0",
+            "p": 6.34
+          },
+          {
+            "score": "0:1",
+            "p": 6.08
           }
         ],
-        "samples": 91,
+        "samples": 313,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36609,26 +36711,26 @@
         "scores": [
           {
             "score": "1:0",
-            "p": 9.8
-          },
-          {
-            "score": "2:0",
-            "p": 9.43
+            "p": 9.6
           },
           {
             "score": "1:1",
-            "p": 9.07
+            "p": 9.43
+          },
+          {
+            "score": "2:0",
+            "p": 8.55
           },
           {
             "score": "2:1",
-            "p": 8.36
+            "p": 7.92
           },
           {
-            "score": "3:0",
-            "p": 6.52
+            "score": "0:0",
+            "p": 6.97
           }
         ],
-        "samples": 91,
+        "samples": 313,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36641,26 +36743,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 8.76
+            "p": 7.78
           },
           {
             "score": "1:2",
-            "p": 7.77
-          },
-          {
-            "score": "0:1",
-            "p": 6.83
-          },
-          {
-            "score": "0:2",
-            "p": 6.38
+            "p": 6.35
           },
           {
             "score": "2:1",
-            "p": 6.12
+            "p": 6.09
+          },
+          {
+            "score": "1:0",
+            "p": 6.03
+          },
+          {
+            "score": "0:1",
+            "p": 5.73
           }
         ],
-        "samples": 95,
+        "samples": 317,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36673,26 +36775,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 10.42
-          },
-          {
-            "score": "1:0",
-            "p": 8.26
+            "p": 10.1
           },
           {
             "score": "0:1",
-            "p": 8.13
+            "p": 8.32
           },
           {
-            "score": "2:1",
-            "p": 7.27
+            "score": "1:0",
+            "p": 7.63
+          },
+          {
+            "score": "1:2",
+            "p": 7.43
           },
           {
             "score": "0:0",
-            "p": 7.25
+            "p": 6.9
           }
         ],
-        "samples": 95,
+        "samples": 317,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36705,26 +36807,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.18
-          },
-          {
-            "score": "1:2",
-            "p": 7.79
+            "p": 9.27
           },
           {
             "score": "0:1",
-            "p": 7.32
+            "p": 7.74
+          },
+          {
+            "score": "1:2",
+            "p": 7.72
           },
           {
             "score": "0:2",
-            "p": 6.55
+            "p": 6.76
           },
           {
-            "score": "2:1",
-            "p": 6.29
+            "score": "1:0",
+            "p": 6.24
           }
         ],
-        "samples": 95,
+        "samples": 317,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36737,26 +36839,26 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 10.28
-          },
-          {
-            "score": "3:0",
-            "p": 9.62
+            "p": 8.94
           },
           {
             "score": "1:0",
-            "p": 7.93
+            "p": 7.68
           },
           {
-            "score": "4:0",
-            "p": 7.24
+            "score": "3:0",
+            "p": 7.66
           },
           {
             "score": "2:1",
-            "p": 7.09
+            "p": 7.22
+          },
+          {
+            "score": "1:1",
+            "p": 6.75
           }
         ],
-        "samples": 95,
+        "samples": 317,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -36768,28 +36870,28 @@
         "actual": "1:0",
         "scores": [
           {
-            "score": "1:1",
-            "p": 8.55
+            "score": "2:0",
+            "p": 10.52
           },
           {
             "score": "2:1",
-            "p": 8.19
-          },
-          {
-            "score": "2:0",
-            "p": 7.94
+            "p": 9.87
           },
           {
             "score": "1:0",
-            "p": 7.9
+            "p": 9.7
           },
           {
-            "score": "3:1",
-            "p": 5.88
+            "score": "1:1",
+            "p": 9.1
+          },
+          {
+            "score": "3:0",
+            "p": 7.61
           }
         ],
-        "samples": 99,
-        "model": "Kalibriertes Ensemble",
+        "samples": 321,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36800,28 +36902,28 @@
         "actual": "0:2",
         "scores": [
           {
-            "score": "1:0",
-            "p": 8.92
-          },
-          {
             "score": "2:0",
-            "p": 8.89
+            "p": 11.3
           },
           {
-            "score": "1:1",
-            "p": 8.75
+            "score": "1:0",
+            "p": 11.08
           },
           {
             "score": "2:1",
-            "p": 8.32
+            "p": 9.87
+          },
+          {
+            "score": "1:1",
+            "p": 9.68
           },
           {
             "score": "3:0",
-            "p": 6.34
+            "p": 7.68
           }
         ],
-        "samples": 99,
-        "model": "Kalibriertes Ensemble",
+        "samples": 321,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36833,27 +36935,27 @@
         "scores": [
           {
             "score": "3:1",
-            "p": 6.24
-          },
-          {
-            "score": "2:1",
-            "p": 6.03
+            "p": 7.79
           },
           {
             "score": "3:0",
-            "p": 5.34
+            "p": 7.71
           },
           {
             "score": "4:1",
-            "p": 5.21
+            "p": 7.05
           },
           {
-            "score": "2:0",
-            "p": 5.12
+            "score": "4:0",
+            "p": 6.98
+          },
+          {
+            "score": "2:1",
+            "p": 6.45
           }
         ],
-        "samples": 99,
-        "model": "Kalibriertes Ensemble",
+        "samples": 321,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36865,27 +36967,27 @@
         "scores": [
           {
             "score": "0:1",
-            "p": 11.24
-          },
-          {
-            "score": "1:1",
-            "p": 10.94
-          },
-          {
-            "score": "0:0",
-            "p": 9.47
+            "p": 15.66
           },
           {
             "score": "0:2",
-            "p": 8.4
+            "p": 12.78
           },
           {
-            "score": "1:0",
-            "p": 8.35
+            "score": "1:1",
+            "p": 11.15
+          },
+          {
+            "score": "0:0",
+            "p": 9.59
+          },
+          {
+            "score": "1:2",
+            "p": 9.1
           }
         ],
-        "samples": 99,
-        "model": "Kalibriertes Ensemble",
+        "samples": 321,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36897,27 +36999,27 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 8.12
+            "p": 9.7
           },
           {
             "score": "1:2",
-            "p": 7.76
-          },
-          {
-            "score": "0:2",
-            "p": 6.36
+            "p": 9.64
           },
           {
             "score": "0:1",
-            "p": 6.31
+            "p": 7.61
           },
           {
-            "score": "2:1",
-            "p": 5.69
+            "score": "0:2",
+            "p": 7.56
+          },
+          {
+            "score": "1:3",
+            "p": 6.39
           }
         ],
-        "samples": 103,
-        "model": "Kalibriertes Ensemble",
+        "samples": 325,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36929,27 +37031,27 @@
         "scores": [
           {
             "score": "2:0",
-            "p": 8.07
-          },
-          {
-            "score": "2:1",
-            "p": 7.92
-          },
-          {
-            "score": "1:1",
-            "p": 7.24
+            "p": 11.57
           },
           {
             "score": "1:0",
-            "p": 7.05
+            "p": 10.23
+          },
+          {
+            "score": "2:1",
+            "p": 9.65
           },
           {
             "score": "3:0",
-            "p": 6.64
+            "p": 8.72
+          },
+          {
+            "score": "1:1",
+            "p": 8.53
           }
         ],
-        "samples": 103,
-        "model": "Kalibriertes Ensemble",
+        "samples": 325,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36960,28 +37062,28 @@
         "actual": "2:4",
         "scores": [
           {
-            "score": "1:1",
-            "p": 10.37
-          },
-          {
             "score": "0:1",
-            "p": 8.56
+            "p": 12.54
           },
           {
-            "score": "1:0",
-            "p": 7.85
+            "score": "1:1",
+            "p": 12.01
+          },
+          {
+            "score": "0:2",
+            "p": 9.84
           },
           {
             "score": "1:2",
-            "p": 7.47
+            "p": 9.42
           },
           {
             "score": "0:0",
-            "p": 7.28
+            "p": 7.99
           }
         ],
-        "samples": 103,
-        "model": "Kalibriertes Ensemble",
+        "samples": 325,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -36992,28 +37094,28 @@
         "actual": "1:0",
         "scores": [
           {
-            "score": "3:0",
-            "p": 9.44
-          },
-          {
             "score": "4:0",
-            "p": 9.11
-          },
-          {
-            "score": "2:0",
-            "p": 7.92
+            "p": 11.68
           },
           {
             "score": "5:0",
-            "p": 7.5
+            "p": 11.04
           },
           {
-            "score": "3:1",
-            "p": 5.58
+            "score": "3:0",
+            "p": 9.89
+          },
+          {
+            "score": "6:0",
+            "p": 8.69
+          },
+          {
+            "score": "2:0",
+            "p": 6.28
           }
         ],
-        "samples": 103,
-        "model": "Kalibriertes Ensemble",
+        "samples": 325,
+        "model": "Elo + Tore",
         "league": "Süper Lig"
       },
       {
@@ -37025,26 +37127,26 @@
         "scores": [
           {
             "score": "2:1",
-            "p": 6.29
-          },
-          {
-            "score": "2:2",
-            "p": 5.75
+            "p": 6.17
           },
           {
             "score": "1:1",
-            "p": 5.74
+            "p": 5.91
           },
           {
-            "score": "3:1",
-            "p": 5.16
+            "score": "2:2",
+            "p": 5.78
           },
           {
             "score": "1:2",
-            "p": 5.13
+            "p": 5.47
+          },
+          {
+            "score": "3:1",
+            "p": 4.85
           }
         ],
-        "samples": 107,
+        "samples": 329,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37056,27 +37158,27 @@
         "actual": "1:2",
         "scores": [
           {
-            "score": "1:0",
-            "p": 12.41
+            "score": "0:0",
+            "p": 13.24
           },
           {
-            "score": "0:0",
-            "p": 12.17
+            "score": "1:0",
+            "p": 12.36
           },
           {
             "score": "1:1",
-            "p": 11.64
+            "p": 11.42
           },
           {
             "score": "0:1",
-            "p": 10.44
+            "p": 11.12
           },
           {
             "score": "2:0",
-            "p": 7.92
+            "p": 7.42
           }
         ],
-        "samples": 108,
+        "samples": 330,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37089,26 +37191,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 8.92
+            "p": 8.27
           },
           {
             "score": "1:2",
-            "p": 8.14
+            "p": 7.42
           },
           {
             "score": "0:1",
-            "p": 7.91
+            "p": 6.62
           },
           {
             "score": "0:2",
-            "p": 7.58
+            "p": 6.23
           },
           {
-            "score": "1:3",
-            "p": 5.57
+            "score": "2:1",
+            "p": 5.9
           }
         ],
-        "samples": 108,
+        "samples": 330,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37120,27 +37222,27 @@
         "actual": "3:1",
         "scores": [
           {
-            "score": "1:1",
-            "p": 9.55
-          },
-          {
             "score": "1:0",
-            "p": 8.46
+            "p": 10.99
           },
           {
-            "score": "2:1",
-            "p": 8.08
-          },
-          {
-            "score": "2:0",
-            "p": 7.53
+            "score": "1:1",
+            "p": 9.83
           },
           {
             "score": "0:0",
-            "p": 6.13
+            "p": 8.8
+          },
+          {
+            "score": "2:0",
+            "p": 8.7
+          },
+          {
+            "score": "2:1",
+            "p": 7.81
           }
         ],
-        "samples": 110,
+        "samples": 332,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37152,27 +37254,27 @@
         "actual": "1:2",
         "scores": [
           {
-            "score": "1:2",
-            "p": 7.74
+            "score": "0:1",
+            "p": 8.19
           },
           {
             "score": "1:1",
-            "p": 7.49
+            "p": 7.84
           },
           {
             "score": "0:2",
-            "p": 6.71
+            "p": 7.59
           },
           {
-            "score": "0:1",
-            "p": 6.14
+            "score": "1:2",
+            "p": 7.43
           },
           {
-            "score": "1:3",
-            "p": 6.02
+            "score": "0:0",
+            "p": 5.99
           }
         ],
-        "samples": 110,
+        "samples": 332,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37185,26 +37287,26 @@
         "scores": [
           {
             "score": "1:1",
-            "p": 9.05
-          },
-          {
-            "score": "1:2",
-            "p": 8.03
+            "p": 9.34
           },
           {
             "score": "0:1",
-            "p": 7.69
+            "p": 8.2
+          },
+          {
+            "score": "1:2",
+            "p": 8.0
           },
           {
             "score": "0:2",
-            "p": 7.17
+            "p": 7.32
           },
           {
-            "score": "2:1",
-            "p": 5.82
+            "score": "1:0",
+            "p": 6.01
           }
         ],
-        "samples": 112,
+        "samples": 334,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37216,27 +37318,27 @@
         "actual": "1:5",
         "scores": [
           {
-            "score": "1:1",
-            "p": 10.72
+            "score": "0:1",
+            "p": 11.17
           },
           {
-            "score": "0:1",
-            "p": 10.65
+            "score": "1:1",
+            "p": 10.58
           },
           {
             "score": "0:0",
-            "p": 8.79
+            "p": 9.03
           },
           {
             "score": "0:2",
-            "p": 8.2
+            "p": 8.7
           },
           {
-            "score": "1:0",
-            "p": 7.98
+            "score": "1:2",
+            "p": 7.87
           }
         ],
-        "samples": 112,
+        "samples": 334,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       },
@@ -37249,26 +37351,26 @@
         "scores": [
           {
             "score": "2:1",
-            "p": 7.83
-          },
-          {
-            "score": "1:1",
-            "p": 7.32
+            "p": 7.3
           },
           {
             "score": "2:0",
-            "p": 7.29
+            "p": 6.81
           },
           {
-            "score": "1:0",
-            "p": 6.45
+            "score": "1:1",
+            "p": 6.42
           },
           {
             "score": "3:1",
-            "p": 6.31
+            "p": 6.29
+          },
+          {
+            "score": "3:0",
+            "p": 5.92
           }
         ],
-        "samples": 112,
+        "samples": 334,
         "model": "Kalibriertes Ensemble",
         "league": "Süper Lig"
       }
@@ -40954,37 +41056,37 @@
       "temperature": 1.15
     },
     "Süper Lig": {
-      "selected": "Kalibriertes Ensemble",
+      "selected": "Elo + Tore",
       "stats": {
         "V6.1 Ensemble": [
           6,
-          34,
-          277.35290338535805,
-          85
+          33,
+          283.9652805323406,
+          88
         ],
         "Form + Dixon-Coles": [
-          6,
-          31,
-          278.3378458127276,
-          85
+          4,
+          36,
+          288.5672976686123,
+          88
         ],
         "Elo + Tore": [
-          7,
-          33,
-          276.49291938259034,
-          85
+          5,
+          37,
+          280.4506092201072,
+          88
         ],
         "ML Poisson": [
-          6,
+          9,
           34,
-          277.35290338535805,
-          85
+          292.3062680314624,
+          88
         ],
         "Kalibriertes Ensemble": [
           6,
-          34,
-          275.7180413818592,
-          85
+          37,
+          280.8204174069731,
+          88
         ]
       },
       "temperature": 1.3
