@@ -1,13 +1,17 @@
 name: Prognosen aktualisieren
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 5 * * *'
+    - cron: '17 * * * *'
+
 permissions:
   contents: write
+
 concurrency:
   group: predictions
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -16,10 +20,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install 'requests>=2.32,<3'
+
+      - run: pip install -r requirements.txt
+
       - run: python update.py
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
