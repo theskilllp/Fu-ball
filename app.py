@@ -16,7 +16,10 @@ if not p.exists(): st.info('Bitte zuerst GitHub Actions starten.'); st.stop()
 d=json.loads(p.read_text(encoding='utf-8')); tz=ZoneInfo('Europe/Berlin'); now=datetime.now(timezone.utc)
 def date(g): return datetime.fromisoformat(g['date']).astimezone(tz)
 st.caption('Letzter Abruf: '+d['updated'])
-for w in d.get('warnings',[]): st.warning(w)
+warnings = d.get('warnings', [])
+if warnings:
+ with st.expander(f'Datenstatus – {len(warnings)} Hinweise', expanded=False):
+  for w in warnings: st.warning(w)
 leagues=['Bundesliga','Premier League','La Liga','Serie A','Ligue 1','Champions League','Süper Lig','DFB-Pokal','Europa League','Conference League']
 selected=st.multiselect('Wettbewerbe',leagues,default=leagues); period=st.selectbox('Zeitraum',['14 Tage','Heute','Morgen']); today=now.astimezone(tz).date()
 games=[g for g in d['games'] if g['league'] in selected and date(g)>now and (period=='14 Tage' or date(g).date()==today+timedelta(days=int(period=='Morgen')))]
