@@ -27,6 +27,22 @@ BASE='https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data'
 def parse(t): return dt.datetime.fromisoformat(t.replace('Z','+00:00'))
 def fetch_csv(folder,kind,season):
  r=requests.get(f'{BASE}/{folder}/{kind}_{season}.csv',timeout=40); r.raise_for_status(); return list(csv.DictReader(io.StringIO(r.text)))
+def turkey_history(yr, names):
+ season=f'{yr%100:02d}{(yr+1)%100:02d}'
+ r=requests.get(f'https://www.football-data.co.uk/mmz4281/{season}/T1.csv',timeout=40)
+ r.raise_for_status()
+ def key(name):
+  return norm(name.replace('ı','i'))
+ mapping={key(n):n for n in names}
+ rows=[]
+ for f in csv.DictReader(io.StringIO(r.content.decode('cp1252'))):
+  try:
+   day=dt.datetime.strptime(f['Date'],'%d/%m/%Y').date()
+   h,a=mapping.get(key(f['HomeTeam'])),mapping.get(key(f['AwayTeam']))
+   if h and a and h!=a: rows.append((day,h,a,int(f['FTHG']),int(f['FTAG'])))
+  except (ValueError,TypeError,KeyError): continue
+ if not rows: raise ValueError('Keine eindeutig zugeordneten historischen Spiele')
+ return rows
 def run():
  now=dt.datetime.now(dt.timezone.utc); key=os.getenv('FOOTBALL_DATA_KEY','').strip(); path=Path('predictions.json')
  old=json.loads(path.read_text()) if path.exists() else {}; archive=old.get('archive',{}); games=[]; warnings=[]; success=0; historical=old.get("backtest",{}); comparison=old.get("comparison",{})
@@ -72,7 +88,17 @@ def run():
      else:
       for f in fetch_csv(code,'results',f'{yr%100:02d}{(yr+1)%100:02d}'):
        if f.get('ft_home','').isdigit() and f.get('ft_away','').isdigit(): rows.append((dt.date.fromisoformat(f['date']),f['home'],f['away'],int(f['ft_home']),int(f['ft_away'])))
-    except Exception: warnings.append(f'{name}: historische Saison {yr} nicht verfügbar')
+    except Exception as exc:
+     if code=='TUR_1_super-lig':
+      try:
+       extra=turkey_history(yr,{n for row in rows for n in row[1:3]} | {n for _,_,h,a in fixtures for n in (h,a)})
+       rows.extend(extra)
+       warnings.append(f'{name}: Saison {yr}: {len(extra)} zusätzliche zugeordnete Spiele (football-data.co.uk; möglicherweise unvollständig)')
+       continue
+      except Exception as fallback:
+       print(f'{name} {yr}: Ersatzquelle {type(fallback).__name__}')
+     print(f'{name} {yr}: {type(exc).__name__}, HTTP {getattr(getattr(exc,"response",None),"status_code",None)}')
+     warnings.append(f'{name}: historische Saison {yr} nicht verfügbar')
    rows=list(set(rows))
    # Conservative cutoff: only results from earlier UTC calendar days.
    rows.sort()
