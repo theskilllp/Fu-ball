@@ -23,7 +23,7 @@ def ticket(games, title, single=False):
         while n>12 and d.textlength(s,font=font(n,True))>w: n-=1
         txt(x,y,s,n,True)
     d.rounded_rectangle((18,18,742,h-18),radius=24,fill='white'); d.rounded_rectangle((18,18,742,132),radius=24,fill='#c90028')
-    txt(42,35,'FUSSBALL-KI 6.1',34,True,'white'); txt(42,83,title,25,False,'white')
+    txt(42,35,'FUSSBALL-KI 7.0',34,True,'white'); txt(42,83,title,25,False,'white')
     y=155
     for g in games:
         txt(42,y,g['league']+'  |  '+g.get('day',g.get('date','')[:10]),22)

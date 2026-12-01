@@ -8,8 +8,8 @@ def show_ticket(gs,title,key,single=False):
  data=ticket(gs,title,single)
  st.image(data,width=380)
  st.download_button("PNG speichern",data,file_name=key+".png",mime="image/png",key=key)
-st.set_page_config(page_title='Fußball-KI V6.1',page_icon='⚽',layout='wide')
-st.title('⚽ Fußball-KI V6.1')
+st.set_page_config(page_title='Fußball-KI V7',page_icon='⚽',layout='wide')
+st.title('⚽ Fußball-KI V7')
 st.caption('Statistische Prognosen • keine Ergebnisgarantie • Pokalergebnisse je nach Datenquelle')
 p=Path(__file__).with_name('predictions.json')
 if not p.exists(): st.info('Bitte zuerst GitHub Actions starten.'); st.stop()
@@ -29,13 +29,16 @@ with o:
  for league,info in d.get('comparison',{}).items():
   if league not in selected: continue
   with st.expander(league+' · '+info['selected']):
-   st.dataframe([{'Modell':m,'Spiele':v[3],'Erster Tipp %':round(100*v[0]/max(1,v[3]),1),'Unter fünf %':round(100*v[1]/max(1,v[3]),1)} for m,v in info['stats'].items()],hide_index=True)
- st.caption('Modellwahl nach bisherigen Treffern; historische Prognosen wählen nur anhand früherer Tage. Keine Garantie für bessere zukünftige Ergebnisse.')
+   st.dataframe([{'Modell':m,'Spiele':v[3],'Erster Tipp %':round(100*v[0]/max(1,v[3]),1),'Log-Loss':round(v[2]/max(1,v[3]),3),'Unter fünf %':round(100*v[1]/max(1,v[3]),1)} for m,v in info['stats'].items()],hide_index=True)
+ st.caption('Modellwahl nach bisherigem Log-Loss (kleiner ist besser); historische Prognosen wählen nur anhand früherer Tage. Keine Garantie für bessere zukünftige Ergebnisse.')
 with a:
  if not games: st.info('Keine kommenden Spiele im gewählten Zeitraum.')
  for g in games:
   with st.container(border=True):
    show_ticket([g],'Einzelspiel','single_'+g['id'],True)
+   if 'outcome' in g:
+    st.caption('Heimsieg {:.1%} · Remis {:.1%} · Auswärtssieg {:.1%}'.format(*g['outcome']))
+    st.caption('Datengrundlage: '+('gering' if g.get('team_samples',0)<10 else 'ausreichend')+' (historische Spiele je Team, Minimum: '+str(g.get('team_samples',0))+')')
    st.caption(f"Modell: {g.get('model','V5.1')} · {g['samples']} historische Spiele")
 with b:
  def team(s): return ''.join(x for x in s.casefold() if x.isalnum())

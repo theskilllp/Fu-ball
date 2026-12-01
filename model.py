@@ -1,38 +1,45 @@
 import math
 from collections import defaultdict
-MODELS=['Poisson bisher','Form + Heimvorteil','Dixon-Coles','Elo + Tore','Ensemble']
-def distributions(rows,h,a):
- now=max(r[0] for r in rows)
- def rates(half,k):
-  w=[2**(-(now-r[0]).days/half) for r in rows]; total=sum(w)
-  mh=sum(r[3]*v for r,v in zip(rows,w))/total; ma=sum(r[4]*v for r,v in zip(rows,w))/total
-  def avg(team,side,idx,prior):
-   z=[(r[idx],v) for r,v in zip(rows,w) if r[side]==team]; return (sum(x*v for x,v in z)+k*prior)/(sum(v for x,v in z)+k)
-  return avg(h,1,3,mh)*avg(a,2,3,mh)/max(.1,mh),avg(a,2,4,ma)*avg(h,1,4,ma)/max(.1,ma)
- def grid(x,y,rho=0):
-  x=max(.15,min(5,x)); y=max(.15,min(5,y)); p={}
-  for i in range(16):
-   for j in range(16):
-    tau={(0,0):1-x*y*rho,(0,1):1+x*rho,(1,0):1+y*rho,(1,1):1-rho}.get((i,j),1)
-    p[f'{i}:{j}']=math.exp(-x-y)*x**i*y**j/math.factorial(i)/math.factorial(j)*max(.01,tau)
-  z=sum(p.values()); return {s:v/z for s,v in p.items()}
- x,y=rates(180,5); u,v=rates(45,3)
- elo=defaultdict(lambda:1500.)
- for _,b,c,i,j in sorted(rows):
-  e=1/(1+10**((elo[c]-elo[b]-65)/400)); delta=24*((1 if i>j else .5 if i==j else 0)-e); elo[b]+=delta; elo[c]-=delta
- f=max(-.65,min(.65,(elo[h]-elo[a])/650))
- ps=[grid(x,y),grid(u,v),grid(u,v,-.08),grid((x+u)/2*math.exp(f),(y+v)/2*math.exp(-f))]; ps.append({s:sum(p[s] for p in ps)/4 for s in ps[0]}); return dict(zip(MODELS,ps))
-def top(p): return [{'score':s,'p':round(v*100,2)} for s,v in sorted(p.items(),key=lambda x:-x[1])[:5]]
+import numpy as np
+from sklearn.ensemble import HistGradientBoostingRegressor
+from baseline import distributions as legacy, top
+MODELS=['V6.1 Ensemble','Form + Dixon-Coles','Elo + Tore','ML Poisson','Kalibriertes Ensemble']
+def features(rows,h,a,day):
+ def team(t):
+  z=[(r[3],r[4]) if r[1]==t else (r[4],r[3]) for r in rows if t in r[1:3]]
+  return [v for n in (5,10,20) for v in (np.mean([x[0] for x in z[-n:]]) if z else 1.3,np.mean([x[1] for x in z[-n:]]) if z else 1.3)]+[len(z),min(30,(day-max((r[0] for r in rows if t in r[1:3]),default=day)).days)]
+ return team(h)+team(a)
+def grid(x,y):
+ x,y=np.clip([x,y],.1,7); p={f'{i}:{j}':math.exp(-x-y)*x**i*y**j/math.factorial(i)/math.factorial(j) for i in range(16) for j in range(16)}; z=sum(p.values()); return {k:v/z for k,v in p.items()}
+def fit(rows):
+ X=[]; Y=[]; past=[]
+ for day in sorted({r[0] for r in rows}):
+  batch=[r for r in rows if r[0]==day]
+  if len(past)>=30:
+   for r in batch: X.append(features(past,r[1],r[2],day)); Y.append(r[3:5])
+  past.extend(batch)
+ if len(X)<100:return None
+ return [HistGradientBoostingRegressor(loss='poisson',max_iter=65,max_leaf_nodes=9,l2_regularization=3,random_state=7).fit(X,np.array(Y)[:,i]) for i in range(2)]
+def distributions(rows,h,a,models=None,temp=1,day=None):
+ p=legacy(rows,h,a); b=p['Ensemble']; d=p['Dixon-Coles']; e=p['Elo + Tore']; day=day or max(r[0] for r in rows)
+ ml=grid(*[m.predict([features(rows,h,a,day)])[0] for m in models]) if models else b
+ mix={k:(b[k]+d[k]+e[k]+ml[k])/4 for k in b}; mix={k:v**(1/temp) for k,v in mix.items()}; z=sum(mix.values()); mix={k:v/z for k,v in mix.items()}
+ return dict(zip(MODELS,[b,d,e,ml,mix]))
 def choose(stats):
- return max(MODELS,key=lambda m:(stats[m][0],stats[m][1],-stats[m][2])) if sum(stats[MODELS[0]][:2])>=0 and stats[MODELS[0]][3]>=30 else MODELS[-1]
+ base=stats[MODELS[0]]; return min(MODELS,key=lambda m:stats[m][2]/max(1,stats[m][3])) if base[3]>=50 else MODELS[0]
 def evaluate(rows,completed,cutoff):
- stats={m:[0,0,0.,0] for m in MODELS}; tests=[]; last=None; selected=MODELS[-1]
- for ident,day,h,a,actual in sorted(completed,key=lambda r:r[1]):
+ stats={m:[0,0,0.,0] for m in MODELS}; tests=[]; models=None; lastfit=None; temp=1.; calibration={t:0. for t in (.85,1.,1.15,1.3)}; ncal=0
+ for day in sorted({r[1] for r in completed if r[1]>=cutoff}):
   past=[r for r in rows if r[0]<day]
-  if len(past)<30: continue
-  if day!=last: selected=choose(stats); last=day
-  ps=distributions(past,h,a); scores=top(ps[selected]); tests.append({'id':ident,'day':day.isoformat(),'home':h,'away':a,'actual':actual,'scores':scores,'samples':len(past),'model':selected})
-  # Same-day outcomes cannot influence model choice: defer updates until next day.
-  for m,p in ps.items():
-   t=top(p); stats[m][0]+=t[0]['score']==actual; stats[m][1]+=actual in [s['score'] for s in t]; stats[m][2]-=math.log(max(1e-12,p.get(actual,0))); stats[m][3]+=1
- return tests,stats
+  if len(past)<30:continue
+  if lastfit is None or (day-lastfit).days>=14: models=fit(past); lastfit=day
+  selected=choose(stats); temp=min(calibration,key=calibration.get) if ncal>=50 else 1.
+  for ident,_,h,a,actual in [r for r in completed if r[1]==day]:
+   ps=distributions(past,h,a,models,temp,day); scores=top(ps[selected]); tests.append(dict(id=ident,day=day.isoformat(),home=h,away=a,actual=actual,scores=scores,samples=len(past),model=selected))
+   for m,p in ps.items():
+    t=top(p); stats[m][0]+=t[0]['score']==actual; stats[m][1]+=actual in [s['score'] for s in t]; stats[m][2]-=math.log(max(1e-12,p.get(actual,0))); stats[m][3]+=1
+   p=ps[MODELS[-1]]
+   for t in calibration:
+    q={k:v**(temp/t) for k,v in p.items()}; calibration[t]-=math.log(max(1e-12,q.get(actual,0)/sum(q.values())))
+   ncal+=1
+ return tests,stats,min(calibration,key=calibration.get) if ncal>=50 else 1.

@@ -1,7 +1,7 @@
 import os,json,math,datetime as dt
 from pathlib import Path
 import requests
-from model import evaluate, distributions, choose, top
+from model import evaluate, distributions, choose, top, fit
 LEAGUES={'BL1':'Bundesliga','PL':'Premier League','PD':'La Liga','SA':'Serie A','FL1':'Ligue 1','CL':'Champions League'}
 ALIASES={'bayern munich':'bayern munich','bayern munchen':'bayern munich','bayern münchen':'bayern munich'}
 def norm(s):
@@ -36,6 +36,7 @@ def run():
    rows=[]; fixtures=[]; finals={}; completed=[]; crests={}
    if code in LEAGUES:
     if not key: raise ValueError('FOOTBALL_DATA_KEY fehlt')
+    time.sleep(7)
     r=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',headers={'X-Auth-Token':key},timeout=40); r.raise_for_status()
     for f in r.json()['matches']:
      t=parse(f['utcDate']); h=f['homeTeam']['name']; a=f['awayTeam']['name']; g=f['score']['fullTime']; ident=f'{code}:{f["id"]}'
@@ -57,9 +58,26 @@ def run():
      if not f.get('time'): continue
      day=dt.date.fromisoformat(f['date']); h=f['home']; a=f['away']; t=dt.datetime.fromisoformat(f"{day}T{f['time']}").replace(tzinfo=dt.timezone(dt.timedelta(hours=1)))
      fixtures.append((f'{code}:{day}:{h}:{a}',t,h,a))
+   # Historical seasons, if the free provider permits them.
+   for yr in (year-2,year-1):
+    try:
+     if code in LEAGUES:
+      time.sleep(7)
+      rr=requests.get(f'https://api.football-data.org/v4/competitions/{code}/matches',params={'season':yr},headers={'X-Auth-Token':key},timeout=30); rr.raise_for_status()
+      for f in rr.json()['matches']:
+       if f['status']!='FINISHED': continue
+       g=f['score']['fullTime'] if f['score'].get('duration') in (None,'REGULAR') else f['score'].get('regularTime',{})
+       h,a=f['homeTeam']['name'],f['awayTeam']['name']
+       if h and a and g.get('home') is not None and g.get('away') is not None: rows.append((parse(f['utcDate']).date(),h,a,g['home'],g['away']))
+     else:
+      for f in fetch_csv(code,'results',f'{yr%100:02d}{(yr+1)%100:02d}'):
+       if f.get('ft_home','').isdigit() and f.get('ft_away','').isdigit(): rows.append((dt.date.fromisoformat(f['date']),f['home'],f['away'],int(f['ft_home']),int(f['ft_away'])))
+    except Exception: warnings.append(f'{name}: historische Saison {yr} nicht verfügbar')
+   rows=list(set(rows))
    # Conservative cutoff: only results from earlier UTC calendar days.
-   tested,stats=evaluate(rows,completed,now.date()-dt.timedelta(days=90))
-   selected=choose(stats); comparison[name]={'selected':selected,'stats':stats}
+   rows.sort()
+   tested,stats,temp=evaluate(rows,completed,now.date()-dt.timedelta(days=90))
+   selected=choose(stats); trained=fit(rows); comparison[name]={'selected':selected,'stats':stats,'temperature':temp}
    historical[name]=[dict(g,league=name) for g in tested if g['day'] >= (now.date()-dt.timedelta(days=90)).isoformat()]
    for ident,score in finals.items():
     if ident in archive: archive[ident]['actual']=score
@@ -67,7 +85,10 @@ def run():
    for ident,t,h,a in fixtures:
     if not now<t<=now+dt.timedelta(days=14): continue
     if not h or not a: continue
-    scores=top(distributions(rows,h,a)[selected]); item={'id':ident,'league':name,'date':t.isoformat(),'home':h,'away':a,'scores':scores,'samples':len(rows),'model':selected,'source':'football-data.org' if code in LEAGUES else 'open-matchday','generated':now.isoformat(),'home_crest':crests.get(h),'away_crest':crests.get(a)}
+    prob=distributions(rows,h,a,trained,temp,t.date())[selected]; scores=top(prob); outcome=[0.,0.,0.]
+    for score,v in prob.items():
+     i,j=map(int,score.split(':')); outcome[0 if i>j else 1 if i==j else 2]+=v
+    item={'id':ident,'league':name,'date':t.isoformat(),'home':h,'away':a,'scores':scores,'outcome':outcome,'team_samples':min(sum(h in r[1:3] for r in rows),sum(a in r[1:3] for r in rows)),'samples':len(rows),'model':selected,'source':'football-data.org' if code in LEAGUES else 'open-matchday','generated':now.isoformat(),'home_crest':crests.get(h),'away_crest':crests.get(a)}
     games.append(item); archive[ident]=item.copy()
    success+=1
   except Exception as e:
