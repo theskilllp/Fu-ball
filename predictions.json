@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:52:11.054776+00:00",
+  "updated": "2026-12-01T11:27:25.980511+00:00",
   "games": [
     {
       "id": "GER_CUP_dfb-pokal:2026-12-01:Holstein Kiel:FC Cologne",
@@ -38,7 +38,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -79,7 +79,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -161,7 +161,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -202,7 +202,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -284,7 +284,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -325,7 +325,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -735,7 +735,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -776,7 +776,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -858,7 +858,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1063,7 +1063,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1227,7 +1227,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -1760,7 +1760,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2252,7 +2252,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2498,7 +2498,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2539,7 +2539,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -2826,7 +2826,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -3072,7 +3072,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -3974,7 +3974,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4015,7 +4015,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4056,7 +4056,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4097,7 +4097,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4138,7 +4138,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4179,7 +4179,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4220,7 +4220,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4261,7 +4261,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4302,7 +4302,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4343,7 +4343,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4384,7 +4384,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4425,7 +4425,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4466,7 +4466,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4507,7 +4507,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4548,7 +4548,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4589,7 +4589,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4630,7 +4630,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4671,7 +4671,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4712,7 +4712,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4753,7 +4753,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4794,7 +4794,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4835,7 +4835,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4876,7 +4876,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4917,7 +4917,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4958,7 +4958,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -4999,7 +4999,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5040,7 +5040,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5081,7 +5081,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5122,7 +5122,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5163,7 +5163,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5204,7 +5204,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5245,7 +5245,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5286,7 +5286,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5327,7 +5327,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5368,7 +5368,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5409,7 +5409,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5450,7 +5450,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5655,7 +5655,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -5778,7 +5778,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6229,7 +6229,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6680,7 +6680,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -6967,7 +6967,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7008,7 +7008,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7295,7 +7295,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -7623,7 +7623,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13026,7 +13026,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13067,7 +13067,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13108,7 +13108,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13149,7 +13149,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13190,7 +13190,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13231,7 +13231,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13272,7 +13272,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13313,7 +13313,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13354,7 +13354,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13395,7 +13395,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13436,7 +13436,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13477,7 +13477,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13518,7 +13518,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13559,7 +13559,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13600,7 +13600,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13641,7 +13641,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13682,7 +13682,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13723,7 +13723,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13764,7 +13764,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13805,7 +13805,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13846,7 +13846,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13887,7 +13887,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13928,7 +13928,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -13969,7 +13969,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14010,7 +14010,7 @@
       "samples": 51,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14051,7 +14051,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14092,7 +14092,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14133,7 +14133,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14174,7 +14174,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14215,7 +14215,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14256,7 +14256,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14297,7 +14297,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14338,7 +14338,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14379,7 +14379,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14420,7 +14420,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14461,7 +14461,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14502,7 +14502,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14543,7 +14543,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14584,7 +14584,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14625,7 +14625,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14666,7 +14666,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14707,7 +14707,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14748,7 +14748,7 @@
       "samples": 90,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14789,7 +14789,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14830,7 +14830,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14871,7 +14871,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14912,7 +14912,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14953,7 +14953,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -14994,7 +14994,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15035,7 +15035,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15076,7 +15076,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15117,7 +15117,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15158,7 +15158,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15199,7 +15199,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15240,7 +15240,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15281,7 +15281,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15322,7 +15322,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15363,7 +15363,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15404,7 +15404,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15445,7 +15445,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15486,7 +15486,7 @@
       "samples": 72,
       "model": "V6.1 Ensemble",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     },
@@ -15691,7 +15691,7 @@
       "samples": 337,
       "model": "Elo + Tore",
       "source": "open-matchday",
-      "generated": "2026-12-01T10:52:11.054776+00:00",
+      "generated": "2026-12-01T11:27:25.980511+00:00",
       "home_crest": null,
       "away_crest": null
     }
